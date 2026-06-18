@@ -1,0 +1,1411 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Seção Internacional Francesa | Colégio Christus</title>
+<meta name="description" content="Uma educação trilíngue com olhar francês e abertura para o mundo. Percurso internacional de excelência, chancelado pelo governo francês, no Colégio Christus, em Fortaleza.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,400&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+  :root{
+    --azul:#1E3C6D;
+    --azul-escuro:#142A4E;
+    --azul-claro:#EAF1FB;
+    --vermelho:#D82D37;
+    --vermelho-claro:#FDECEA;
+    --creme:#FBF7EF;
+    --amarelo:#F4B942;
+    --tinta:#2A3550;
+    --cinza:#5d6880;
+    --borda:rgba(30,60,109,.14);
+    --display:"Bricolage Grotesque",sans-serif;
+    --texto:"Nunito",sans-serif;
+    --mao:"Caveat",cursive;
+    --raio:26px;
+    --sombra-dura:0 10px 0 -4px rgba(30,60,109,.16);
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth;scroll-padding-top:96px}
+  body{font-family:var(--texto);color:var(--tinta);line-height:1.65;background:var(--creme);overflow-x:hidden}
+  img{max-width:100%;display:block}
+  h1,h2,h3,h4{font-family:var(--display);color:var(--azul);line-height:1.12;letter-spacing:-.01em}
+  .container{max-width:1160px;margin:0 auto;padding:0 24px}
+  section{padding:96px 0;position:relative}
+  .kicker{display:inline-flex;align-items:center;gap:8px;font-family:var(--texto);font-size:.82rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--vermelho);background:#fff;border:2px solid var(--vermelho);border-radius:50px;padding:7px 18px;margin-bottom:20px;transform:rotate(-1.5deg)}
+  .section-title{font-size:clamp(1.9rem,4vw,2.9rem);font-weight:800;margin-bottom:20px;text-wrap:balance}
+  .lead{font-size:1.13rem;color:var(--cinza);max-width:720px}
+  .tricolor{height:5px;background:linear-gradient(90deg,var(--azul) 0 33.3%,#fff 33.3% 66.6%,var(--vermelho) 66.6% 100%)}
+  .rabisco{position:relative;display:inline-block;white-space:nowrap}
+  .rabisco svg{position:absolute;left:-2%;bottom:-.22em;width:104%;height:.38em;overflow:visible}
+  .rabisco svg path{fill:none;stroke:var(--vermelho);stroke-width:7;stroke-linecap:round}
+
+  /* ===== Animações (estado oculto só com JS ativo) ===== */
+  html.js .reveal{opacity:0;transform:translateY(34px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.3,1)}
+  html.js .reveal.visivel{opacity:1;transform:none}
+  .reveal-d1{transition-delay:.1s}.reveal-d2{transition-delay:.2s}.reveal-d3{transition-delay:.3s}
+  @keyframes flutua{0%,100%{transform:translateY(0) rotate(var(--rot,0deg))}50%{transform:translateY(-14px) rotate(var(--rot,0deg))}}
+  @keyframes balanca{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+  @keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+  @media(prefers-reduced-motion:reduce){
+    html.js .reveal{opacity:1;transform:none;transition:none}
+    *{animation:none!important}
+    html{scroll-behavior:auto}
+  }
+
+  /* ===== Header ===== */
+  header{position:sticky;top:0;z-index:100;background:rgba(251,247,239,.92);backdrop-filter:blur(12px);border-bottom:1.5px solid var(--borda)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:80px}
+  .nav-logo img{height:56px;width:auto;transition:transform .3s}
+  .nav-logo:hover img{transform:scale(1.04) rotate(-1deg)}
+  .nav-links{display:flex;align-items:center;gap:24px;list-style:none}
+  .nav-links a{font-size:.92rem;font-weight:800;color:var(--azul);text-decoration:none;transition:color .2s;position:relative}
+  .nav-links a:not(.btn)::after{content:"";position:absolute;left:0;right:100%;bottom:-5px;height:3px;background:var(--vermelho);border-radius:3px;transition:right .25s}
+  .nav-links a:not(.btn):hover::after{right:0}
+  .btn{display:inline-block;font-family:var(--texto);font-weight:800;font-size:.95rem;text-decoration:none;border-radius:50px;padding:14px 30px;transition:transform .2s,box-shadow .2s,background .2s;cursor:pointer;border:none}
+  .btn-red{background:var(--vermelho);color:#fff;box-shadow:0 6px 0 #a31822}
+  .btn-red:hover{transform:translateY(-3px);box-shadow:0 9px 0 #a31822}
+  .btn-red:active{transform:translateY(2px);box-shadow:0 3px 0 #a31822}
+  .btn-outline{border:2.5px solid var(--azul);color:var(--azul);background:transparent;box-shadow:0 6px 0 rgba(30,60,109,.18)}
+  .btn-outline:hover{transform:translateY(-3px);box-shadow:0 9px 0 rgba(30,60,109,.18);background:#fff}
+  .btn-nav{padding:11px 24px;font-size:.86rem}
+  .nav-links a.btn-red,.nav-links a.btn-red:hover{color:#fff}
+  .hamburger{display:none;background:none;border:none;cursor:pointer;padding:8px}
+  .hamburger span{display:block;width:26px;height:3px;background:var(--azul);margin:5px 0;border-radius:3px}
+
+  /* ===== Doodles ===== */
+  .doodle{position:absolute;pointer-events:none;z-index:1}
+  .doodle svg{width:100%;height:100%;overflow:visible}
+  .flutuante{animation:flutua 6s ease-in-out infinite}
+
+  /* ===== Hero ===== */
+  .hero{padding:90px 0 70px;background:
+    radial-gradient(rgba(30,60,109,.10) 1.5px,transparent 1.5px);
+    background-size:26px 26px;position:relative;overflow:hidden}
+  .hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:60px;align-items:center;position:relative;z-index:2}
+  .hero-badge{display:inline-flex;align-items:center;gap:10px;background:#fff;border:2px solid var(--azul);border-radius:50px;padding:9px 20px;font-size:.85rem;font-weight:800;color:var(--azul);margin-bottom:28px;transform:rotate(-1.2deg);box-shadow:var(--sombra-dura)}
+  .flag{display:inline-block;width:22px;height:15px;border-radius:3px;overflow:hidden;background:linear-gradient(90deg,#27408f 0 33.3%,#fff 33.3% 66.6%,#e8392f 66.6% 100%);outline:1.5px solid rgba(30,60,109,.25)}
+  .hero h1{font-size:clamp(2.3rem,5.6vw,4rem);font-weight:800;margin-bottom:26px;text-wrap:balance}
+  .hero h1 .vermelha{color:var(--vermelho)}
+  .hero p.sub{font-size:1.18rem;color:var(--cinza);max-width:540px;margin-bottom:38px}
+  .hero-ctas{display:flex;gap:18px;flex-wrap:wrap;align-items:center}
+  .hero-nota{font-family:var(--mao);font-size:1.25rem;color:var(--azul);transform:rotate(-2deg);display:inline-flex;align-items:center;gap:6px}
+
+  .hero-visual{position:relative;display:flex;justify-content:center}
+  .postal{background:#fff;border:2px solid var(--azul);border-radius:26px;padding:16px 16px 12px;box-shadow:0 14px 0 -6px rgba(30,60,109,.18);transform:rotate(2deg);width:min(460px,100%);position:relative;transition:transform .35s}
+  .postal:hover{transform:rotate(.5deg) scale(1.02)}
+  .postal .fita{position:absolute;top:-16px;left:50%;transform:translateX(-50%) rotate(-3deg);width:130px;height:34px;background:rgba(244,185,66,.65);border-radius:4px;z-index:3}
+  .postal-cena{border-radius:16px;background:linear-gradient(180deg,#d8e9fc 0%,#edf5ff 64%,#f8fbff 100%);border:2px solid var(--borda);overflow:hidden}
+  .postal-cena svg{display:block;width:100%;height:auto}
+  .postal-rodape{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 8px 4px}
+  .postal-rodape .msg{font-family:var(--mao);font-size:1.5rem;color:var(--azul);transform:rotate(-1.5deg);line-height:1.15}
+  .carimbo{flex:none;width:78px;height:78px;border-radius:50%;border:2.5px dashed var(--vermelho);color:var(--vermelho);display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:800;font-size:.55rem;letter-spacing:.09em;text-transform:uppercase;text-align:center;transform:rotate(9deg);line-height:1.5}
+  .carimbo b{font-size:.64rem}
+  .selo{position:absolute;font-family:var(--texto);font-weight:800;font-size:.78rem;letter-spacing:.04em;background:var(--vermelho);color:#fff;border-radius:50px;padding:9px 18px;box-shadow:0 5px 0 #a31822;z-index:4}
+  .selo.s1{top:-12px;right:-20px;transform:rotate(7deg)}
+  .balao{position:absolute;z-index:4;font-family:var(--display);font-weight:700;font-size:1.05rem;padding:10px 22px;border-radius:50px;animation:flutua 5.5s ease-in-out infinite}
+  .balao::after{content:"";position:absolute;bottom:-6px;left:26px;width:14px;height:14px;background:inherit;border-radius:3px;transform:rotate(45deg)}
+  .balao.b1{top:-30px;left:-20px;background:var(--vermelho);color:#fff;--rot:-7deg;box-shadow:0 6px 0 #a31822}
+  .balao.b2{top:36%;right:-36px;background:var(--azul);color:#fff;--rot:5deg;animation-delay:1.1s;box-shadow:0 6px 0 var(--azul-escuro)}
+  .balao.b3{bottom:-26px;left:30%;background:var(--amarelo);color:var(--azul);--rot:-4deg;animation-delay:2.2s;box-shadow:0 6px 0 #c98f1d}
+  .balao.b3::after{bottom:auto;top:-6px}
+
+  /* ===== Marquee ===== */
+  .marquee{background:var(--azul);padding:16px 0;overflow:hidden;transform:rotate(-1.1deg);margin:10px -20px 0;position:relative;z-index:5;border-top:3px solid var(--azul-escuro);border-bottom:3px solid var(--azul-escuro)}
+  .marquee-faixa{display:flex;width:max-content;animation:marquee 28s linear infinite;gap:0}
+  .marquee span{font-family:var(--display);font-weight:700;font-size:1.25rem;color:#fff;padding:0 22px;white-space:nowrap}
+  .marquee .estrela{color:var(--amarelo)}
+  .marquee .vazado{color:transparent;-webkit-text-stroke:1.3px rgba(255,255,255,.8)}
+
+  /* ===== Sticker stats ===== */
+  .stats{padding:74px 0 10px}
+  .stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:26px}
+  .stat{background:#fff;border:2px solid var(--azul);border-radius:22px;padding:28px 18px;text-align:center;box-shadow:var(--sombra-dura);transition:transform .3s;display:flex;flex-direction:column;align-items:center;justify-content:center}
+  .stat:nth-child(odd){transform:rotate(-1.4deg)}
+  .stat:nth-child(even){transform:rotate(1.4deg)}
+  .stat:hover{transform:rotate(0) translateY(-6px)}
+  .stat .num{font-family:var(--display);font-size:2.3rem;font-weight:800;color:var(--vermelho);line-height:1}
+  .stat .lab{font-size:.9rem;color:var(--cinza);font-weight:700;margin-top:8px}
+
+  /* ===== Proposta ===== */
+  .proposta-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:70px;align-items:start}
+  .proposta-grid p{margin-bottom:18px;color:#414d68;font-size:1.04rem}
+  .bento{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+  .bento-card{background:#fff;border:2px solid var(--borda);border-radius:22px;padding:26px 24px;transition:transform .3s,border-color .3s,box-shadow .3s}
+  .bento-card:hover{transform:translateY(-6px) rotate(-.6deg);border-color:var(--azul);box-shadow:var(--sombra-dura)}
+  .bento-card:nth-child(1) .bento-emoji{background:var(--vermelho-claro)}
+  .bento-card:nth-child(2) .bento-emoji{background:var(--azul-claro)}
+  .bento-card:nth-child(3) .bento-emoji{background:#FDF1D7}
+  .bento-card:nth-child(4) .bento-emoji{background:var(--azul-claro)}
+  .bento-emoji{width:52px;height:52px;border-radius:16px;background:var(--azul-claro);display:flex;align-items:center;justify-content:center;font-size:1.5rem;margin-bottom:14px;transform:rotate(-4deg)}
+  .bento-card h4{font-size:1.08rem;margin-bottom:6px}
+  .bento-card p{font-size:.95rem;color:var(--cinza);margin:0}
+
+  /* ===== Idiomas ===== */
+  .secao-azulclaro{background:var(--azul-claro);border-radius:60px;margin:0 18px}
+  .idiomas{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:52px}
+  .idioma{background:#fff;border-radius:var(--raio);padding:38px 32px;border:2px solid var(--azul);position:relative;box-shadow:var(--sombra-dura);transition:transform .3s}
+  .idioma:nth-child(1){transform:rotate(-1deg)}
+  .idioma:nth-child(3){transform:rotate(1deg)}
+  .idioma:hover{transform:translateY(-8px) rotate(0)}
+  .idioma .bandeira{position:absolute;top:-18px;right:24px;width:54px;height:38px;border-radius:8px;border:2.5px solid #fff;box-shadow:0 4px 12px rgba(20,42,78,.25);transform:rotate(6deg)}
+  .band-fr{background:linear-gradient(90deg,#27408f 0 33.3%,#fff 33.3% 66.6%,#e8392f 66.6% 100%)}
+  .band-br{background:linear-gradient(135deg,#1d8a4a 0 100%);position:relative}
+  .band-br::after{content:"";position:absolute;inset:6px 10px;background:#f3c624;clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%)}
+  .band-en{background:linear-gradient(180deg,#27408f 0 33%,#fff 33% 66%,#e8392f 66% 100%)}
+  .idioma .pct{font-family:var(--display);font-size:3.2rem;font-weight:800;color:var(--azul);line-height:1}
+  .idioma h3{font-size:1.35rem;margin:8px 0 10px}
+  .idioma .horas{display:inline-block;font-size:.8rem;font-weight:800;color:var(--vermelho);background:var(--vermelho-claro);border-radius:50px;padding:6px 16px;margin-bottom:14px}
+  .idioma p{font-size:.96rem;color:var(--cinza)}
+  .barra{display:flex;height:22px;border-radius:50px;overflow:hidden;margin-top:54px;border:2px solid var(--azul);background:#fff;padding:3px;gap:3px}
+  .barra div{height:100%;border-radius:50px;transition:width 1.2s cubic-bezier(.2,.7,.3,1)}
+  .barra .b-fr{width:60%;background:var(--azul)}
+  .barra .b-pt{width:30%;background:var(--vermelho)}
+  .barra .b-en{width:10%;background:var(--amarelo)}
+  html.js .barra:not(.ativa) .b-fr,html.js .barra:not(.ativa) .b-pt,html.js .barra:not(.ativa) .b-en{width:0}
+  .barra-leg{display:flex;justify-content:space-between;margin-top:14px;font-size:.9rem;font-weight:700;color:var(--cinza);flex-wrap:wrap;gap:10px}
+  .ponto{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+
+  /* ===== Pilares ===== */
+  .ped-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:52px}
+  .ped-card{background:#fff;border:2px solid var(--borda);border-radius:var(--raio);padding:36px 32px;transition:transform .3s,border-color .3s,box-shadow .3s;position:relative;overflow:hidden}
+  .ped-card::after{content:"";position:absolute;right:-30px;bottom:-30px;width:110px;height:110px;border-radius:50%;background:var(--azul-claro);opacity:0;transition:opacity .3s}
+  .ped-card:hover{transform:translateY(-6px);border-color:var(--azul);box-shadow:var(--sombra-dura)}
+  .ped-card:hover::after{opacity:1}
+  .ped-card .emoji{font-size:2.1rem;margin-bottom:14px;display:inline-block;transform:rotate(-5deg)}
+  .ped-card h3{font-size:1.22rem;margin-bottom:12px;position:relative;z-index:2}
+  .ped-card p{font-size:.98rem;color:var(--cinza);position:relative;z-index:2}
+
+  /* ===== Jornada (timeline) ===== */
+  .jornada{margin-top:60px;position:relative}
+  .jornada-linha{position:absolute;top:30px;left:10%;right:10%;border-top:3px dashed rgba(30,60,109,.35)}
+  .jornada-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+  .j-step{text-align:center;padding:0 12px;position:relative}
+  .j-dot{width:60px;height:60px;border-radius:50%;background:#fff;border:3px solid var(--azul);color:var(--azul);font-family:var(--display);font-weight:800;font-size:.9rem;display:flex;align-items:center;justify-content:center;margin:0 auto 18px;position:relative;z-index:2;box-shadow:0 5px 0 rgba(30,60,109,.18);transition:transform .3s}
+  .j-step:hover .j-dot{transform:scale(1.12) rotate(-6deg)}
+  .j-step.destaque .j-dot{background:var(--vermelho);border-color:var(--vermelho);color:#fff;box-shadow:0 5px 0 #a31822}
+  .j-step h4{font-size:1.05rem;margin-bottom:6px}
+  .j-step p{font-size:.9rem;color:var(--cinza)}
+  .aviao{position:absolute;top:-26px;left:8%;font-size:1.6rem;transform:rotate(10deg)}
+
+  /* ===== Dia a dia ===== */
+  .dia-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:start}
+  .rotina{list-style:none;position:relative;margin-top:10px}
+  .rotina::before{content:"";position:absolute;left:26px;top:14px;bottom:14px;border-left:3px dashed rgba(30,60,109,.3)}
+  .rotina li{display:flex;gap:24px;padding:16px 0;position:relative}
+  .hora{flex:none;width:54px;height:54px;border-radius:50%;background:#fff;border:2.5px solid var(--azul);color:var(--azul);font-weight:800;font-size:1.45rem;display:flex;align-items:center;justify-content:center;position:relative;z-index:2;text-align:center;line-height:1;box-shadow:0 4px 0 rgba(30,60,109,.15);transition:transform .25s}
+  .rotina li:hover .hora{transform:scale(1.12)}
+  .rotina li:nth-child(even) .hora{border-color:var(--vermelho);color:var(--vermelho);box-shadow:0 4px 0 rgba(216,45,55,.2)}
+  .rotina h4{font-size:1.08rem;margin-bottom:4px}
+  .rotina p{font-size:.95rem;color:var(--cinza)}
+
+  .polaroides{display:grid;grid-template-columns:1fr 1fr;gap:30px 24px;position:sticky;top:120px;padding-top:10px}
+  .polaroid{background:#fff;border:1.5px solid var(--borda);padding:12px 12px 14px;border-radius:8px;box-shadow:0 12px 28px rgba(20,42,78,.14);transition:transform .35s;position:relative}
+  .polaroid:nth-child(odd){transform:rotate(-2.4deg)}
+  .polaroid:nth-child(even){transform:rotate(2.2deg)}
+  .polaroid:hover{transform:rotate(0) scale(1.05);z-index:3}
+  .polaroid::before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%) rotate(-2deg);width:84px;height:24px;background:rgba(244,185,66,.6);border-radius:2px}
+  .polaroid .ph{aspect-ratio:1/0.86;border-radius:5px;background:
+    radial-gradient(rgba(30,60,109,.12) 1.5px,transparent 1.5px) 0 0/18px 18px,
+    linear-gradient(145deg,var(--azul-claro),#f4f8fe);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;color:#7d8bab;font-size:1.9rem}
+  .polaroid .ph small{font-size:.68rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase}
+  .polaroid figcaption{font-family:var(--mao);font-size:1.18rem;color:var(--azul);text-align:center;margin-top:8px;line-height:1.2}
+  .polaroid:first-child{grid-column:1/-1;max-width:420px;justify-self:center}
+  .polaroid:first-child .ph{aspect-ratio:16/9.5}
+
+  /* ===== Por que escolher ===== */
+  .secao-azul{background:var(--azul);border-radius:60px;margin:0 18px;overflow:hidden}
+  .secao-azul .section-title{color:#fff}
+  .secao-azul .lead{color:rgba(255,255,255,.78)}
+  .secao-azul .kicker{background:transparent;border-color:var(--amarelo);color:var(--amarelo)}
+  .motivos{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:52px}
+  .motivo{background:rgba(255,255,255,.06);border:2px solid rgba(255,255,255,.16);border-radius:22px;padding:32px 28px;transition:transform .3s,background .3s,border-color .3s}
+  .motivo:hover{transform:translateY(-7px) rotate(-.5deg);background:rgba(255,255,255,.11);border-color:rgba(255,255,255,.4)}
+  .motivo .emoji{width:54px;height:54px;border-radius:16px;background:rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;font-size:1.6rem;margin-bottom:16px;transform:rotate(-4deg)}
+  .motivo h3{font-size:1.12rem;margin-bottom:10px;color:#fff}
+  .motivo p{font-size:.94rem;color:rgba(255,255,255,.75)}
+
+  /* ===== Coordenador ===== */
+  .coord-grid{display:grid;grid-template-columns:330px 1fr;gap:70px;align-items:start}
+  .coord-polaroid{background:#fff;border:1.5px solid var(--borda);padding:14px 14px 18px;border-radius:10px;box-shadow:0 16px 36px rgba(20,42,78,.16);transform:rotate(-2.5deg);position:sticky;top:120px}
+  .coord-polaroid::before{content:"";position:absolute;top:-13px;left:50%;transform:translateX(-50%) rotate(2deg);width:96px;height:26px;background:rgba(244,185,66,.6);border-radius:2px}
+  .coord-polaroid .ph{aspect-ratio:3/3.4;border-radius:6px;background:
+    radial-gradient(rgba(30,60,109,.12) 1.5px,transparent 1.5px) 0 0/18px 18px,
+    linear-gradient(145deg,var(--azul-claro),#f4f8fe);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;color:#7d8bab;font-size:2.4rem}
+  .coord-polaroid .ph small{font-size:.72rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;text-align:center;padding:0 16px}
+  .coord-polaroid figcaption{font-family:var(--mao);font-size:1.35rem;color:var(--azul);text-align:center;margin-top:10px}
+  blockquote{border:2px solid var(--azul);border-radius:22px;background:#fff;padding:24px 28px;margin:26px 0;font-size:1.16rem;font-style:italic;color:var(--azul);font-weight:600;position:relative;box-shadow:var(--sombra-dura);transform:rotate(-.6deg)}
+  blockquote::before{content:"❝";position:absolute;top:-24px;left:22px;font-size:2.4rem;line-height:1;color:var(--vermelho);background:var(--creme);padding:2px 8px;font-style:normal}
+  .coord-texto p{margin-bottom:16px;color:#414d68;font-size:1.03rem}
+  .assinatura{margin-top:30px}
+  .assinatura .nome{font-family:var(--display);font-weight:800;color:var(--azul);font-size:1.2rem}
+  .assinatura .cargo{font-size:.92rem;color:var(--cinza);font-weight:600}
+  .abientot{font-family:var(--mao);font-weight:700;color:var(--vermelho);font-size:1.9rem;margin-top:24px;transform:rotate(-2deg);display:inline-block}
+
+  /* ===== AEFE ===== */
+  .aefe-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+  .aefe-stats{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+  .aefe-stat{background:#fff;border:2px solid var(--azul);border-radius:22px;padding:30px 24px;text-align:center;box-shadow:var(--sombra-dura);transition:transform .3s}
+  .aefe-stat:nth-child(1){transform:rotate(-1.5deg)}
+  .aefe-stat:nth-child(2){transform:rotate(1.5deg)}
+  .aefe-stat:hover{transform:rotate(0) translateY(-5px)}
+  .aefe-stat .num{font-family:var(--display);font-size:2.4rem;font-weight:800;color:var(--azul);line-height:1.1}
+  .aefe-stat .lab{font-size:.9rem;color:var(--cinza);font-weight:700;margin-top:6px}
+  .aefe-stat.cheia{grid-column:1/-1;background:var(--vermelho);border-color:var(--vermelho);box-shadow:0 10px 0 -4px rgba(163,24,34,.5);transform:rotate(-.8deg)}
+  .aefe-stat.cheia .num{color:#fff;font-size:1.5rem}
+  .aefe-stat.cheia .lab{color:rgba(255,255,255,.85)}
+  .aefe-texto p{margin-bottom:16px;color:#414d68;font-size:1.03rem}
+  .link-ext{font-weight:800;color:var(--vermelho);text-decoration:none;border-bottom:2.5px solid var(--vermelho)}
+  .link-ext:hover{background:var(--vermelho-claro)}
+
+  /* ===== Sistema / ciclos ===== */
+  .ciclos{display:grid;grid-template-columns:repeat(5,1fr);gap:18px;margin-top:52px}
+  .ciclo{background:#fff;border:2px solid var(--borda);border-radius:20px;padding:26px 20px;transition:transform .3s,border-color .3s,box-shadow .3s;position:relative}
+  .ciclo:hover{transform:translateY(-6px) rotate(-1deg);border-color:var(--azul);box-shadow:var(--sombra-dura)}
+  .ciclo .num{display:inline-block;font-size:.7rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#fff;background:var(--azul);border-radius:50px;padding:4px 12px}
+  .ciclo:nth-child(even) .num{background:var(--vermelho)}
+  .ciclo h4{font-size:1rem;margin:12px 0 8px}
+  .ciclo p{font-size:.86rem;color:var(--cinza)}
+  details.tabela-eq{margin-top:46px;background:#fff;border:2px solid var(--azul);border-radius:22px;overflow:hidden;box-shadow:var(--sombra-dura)}
+  details.tabela-eq summary{cursor:pointer;list-style:none;padding:24px 30px;font-family:var(--display);font-weight:700;font-size:1.05rem;color:var(--azul);display:flex;justify-content:space-between;align-items:center;gap:16px}
+  details.tabela-eq summary::-webkit-details-marker{display:none}
+  details.tabela-eq summary::after{content:"+";flex:none;width:34px;height:34px;border-radius:50%;background:var(--vermelho);color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.3rem;transition:transform .25s}
+  details.tabela-eq[open] summary::after{transform:rotate(45deg)}
+  .eq-wrap{overflow-x:auto;padding:0 30px 30px}
+  table.eq{width:100%;border-collapse:collapse;font-size:.94rem;min-width:520px}
+  table.eq th{background:var(--azul);color:#fff;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;padding:12px 16px;text-align:left}
+  table.eq th:first-child{border-radius:12px 0 0 0}
+  table.eq th:last-child{border-radius:0 12px 0 0}
+  table.eq td{padding:10px 16px;border-bottom:1.5px solid var(--borda)}
+  table.eq tr:nth-child(even) td{background:var(--azul-claro)}
+  table.eq td:first-child{font-weight:800;color:var(--azul)}
+
+  /* ===== FAQ ===== */
+  .faq-list{max-width:840px;margin:52px auto 0}
+  details.faq{background:#fff;border:2px solid var(--borda);border-radius:20px;margin-bottom:16px;overflow:hidden;transition:border-color .25s,box-shadow .25s}
+  details.faq[open]{border-color:var(--azul);box-shadow:var(--sombra-dura)}
+  details.faq summary{cursor:pointer;list-style:none;padding:22px 28px;font-weight:800;font-size:1.02rem;color:var(--azul);display:flex;justify-content:space-between;align-items:center;gap:16px}
+  details.faq summary::-webkit-details-marker{display:none}
+  details.faq summary::after{content:"+";flex:none;width:32px;height:32px;border-radius:50%;background:var(--vermelho-claro);color:var(--vermelho);display:flex;align-items:center;justify-content:center;font-size:1.3rem;font-weight:700;transition:transform .25s,background .25s}
+  details.faq[open] summary::after{transform:rotate(45deg);background:var(--vermelho);color:#fff}
+  .faq-body{padding:0 28px 24px;color:#414d68;font-size:1rem}
+  .faq-body p{margin-bottom:10px}
+  .faq-body ul{margin:8px 0 10px 22px}
+  table.horarios{border-collapse:separate;border-spacing:0;margin:10px 0;font-size:.96rem;border:2px solid var(--azul);border-radius:14px;overflow:hidden}
+  table.horarios td{padding:12px 20px;border-bottom:1.5px solid var(--borda)}
+  table.horarios tr:last-child td{border-bottom:none}
+  table.horarios td:first-child{background:var(--azul-claro);font-weight:800;color:var(--azul)}
+
+  /* ===== CTA final ===== */
+  .cta-final{background:var(--vermelho);border-radius:60px;margin:0 18px 96px;color:#fff;text-align:center;padding:96px 24px;position:relative;overflow:hidden}
+  .cta-final h2{color:#fff;font-size:clamp(2rem,4.4vw,3.1rem);font-weight:800;max-width:760px;margin:0 auto 20px;text-wrap:balance}
+  .cta-final p{color:rgba(255,255,255,.92);max-width:600px;margin:0 auto 40px;font-size:1.15rem}
+  .btn-white{background:#fff;color:var(--vermelho);box-shadow:0 6px 0 rgba(120,10,18,.45)}
+  .btn-white:hover{transform:translateY(-3px);box-shadow:0 9px 0 rgba(120,10,18,.45)}
+  .sedes{display:flex;gap:18px;justify-content:center;margin-top:46px;flex-wrap:wrap}
+  .sede{background:rgba(255,255,255,.14);border:2px solid rgba(255,255,255,.4);border-radius:18px;padding:16px 30px;font-weight:800;font-size:.95rem}
+  .sede small{display:block;font-weight:600;font-size:.8rem;opacity:.85}
+  .cta-mao{font-family:var(--mao);font-size:1.6rem;color:#ffd9a8;display:inline-block;transform:rotate(-2deg);margin-bottom:14px}
+
+  /* ===== Footer ===== */
+  footer{background:var(--azul-escuro);color:rgba(255,255,255,.75);padding:64px 0 30px}
+  .footer-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:50px;align-items:start}
+  .footer-grid img.f-sif{width:200px;background:#fff;border-radius:16px;padding:16px}
+  .footer-grid img.f-christus{width:175px;margin-top:22px}
+  .footer-grid h4{color:#fff;font-size:.88rem;letter-spacing:.1em;text-transform:uppercase;margin-bottom:16px}
+  .footer-grid ul{list-style:none}
+  .footer-grid li{margin-bottom:10px;font-size:.95rem}
+  .footer-grid a{color:rgba(255,255,255,.75);text-decoration:none}
+  .footer-grid a:hover{color:#fff;text-decoration:underline}
+  .copy{border-top:1px solid rgba(255,255,255,.14);margin-top:48px;padding-top:24px;text-align:center;font-size:.84rem;color:rgba(255,255,255,.45)}
+
+  /* ===== Responsivo ===== */
+  @media(max-width:980px){
+    .hero-grid,.proposta-grid,.dia-grid,.coord-grid,.aefe-grid{grid-template-columns:1fr}
+    .idiomas,.motivos{grid-template-columns:1fr 1fr}
+    .ciclos{grid-template-columns:1fr 1fr}
+    .stats-grid{grid-template-columns:1fr 1fr}
+    .jornada-grid{grid-template-columns:1fr 1fr;gap:38px}
+    .jornada-linha,.aviao{display:none}
+    .coord-polaroid,.polaroides{position:static}
+    .coord-polaroid{max-width:340px;margin:0 auto}
+    .hero-visual{margin-top:44px}
+    .secao-azul,.secao-azulclaro,.cta-final{border-radius:40px}
+  }
+  @media(max-width:700px){
+    section{padding:70px 0}
+    .nav-links{position:fixed;inset:80px 0 auto 0;background:#fff;flex-direction:column;align-items:flex-start;gap:0;padding:10px 24px 24px;box-shadow:0 24px 34px rgba(0,0,0,.14);display:none;z-index:99}
+    .nav-links.aberto{display:flex}
+    .nav-links li{width:100%;border-bottom:1.5px solid var(--borda)}
+    .nav-links a{display:block;padding:15px 0}
+    .nav-links li:last-child{border:none;padding-top:16px}
+    .hamburger{display:block}
+    .doodle{display:none}
+    .nav-right{gap:12px}
+    .lang-switch button{padding:7px 10px;font-size:.74rem}
+    .idiomas,.motivos,.ped-grid,.ciclos,.aefe-stats,.jornada-grid,.stats-grid{grid-template-columns:1fr}
+    .footer-grid{grid-template-columns:1fr;gap:36px}
+    .polaroides{grid-template-columns:1fr 1fr;gap:26px 16px}
+    .bento{grid-template-columns:1fr}
+    .balao{font-size:.92rem;padding:8px 18px}
+    .balao.b1{left:-4px}
+    .balao.b2{right:-6px}
+    .selo.s1{right:-6px}
+    .secao-azul,.secao-azulclaro,.cta-final{border-radius:30px;margin:0 10px}
+    .cta-final{margin-bottom:70px}
+  }
+  .nav-right{display:flex;align-items:center;gap:22px}
+  .lang-switch{display:inline-flex;border:2px solid var(--azul);border-radius:50px;overflow:hidden;background:#fff;flex:none}
+  .lang-switch button{font-family:var(--texto);font-weight:800;font-size:.78rem;letter-spacing:.03em;border:none;background:transparent;color:var(--azul);padding:8px 13px;cursor:pointer;transition:background .2s,color .2s;line-height:1}
+  .lang-switch button+button{border-left:2px solid var(--azul)}
+  .lang-switch button.ativo{background:var(--azul);color:#fff}
+  .lang-switch button:hover:not(.ativo){background:var(--azul-claro)}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="tricolor"></div>
+  <div class="container nav">
+    <a class="nav-logo" href="#topo"><img src="assets/logo-sif.png" alt="Seção Internacional Francesa Christus"></a>
+    <div class="nav-right">
+      <nav>
+        <ul class="nav-links" id="menu">
+          <li><a href="#proposta" data-i18n="nav_proposta">A Proposta</a></li>
+          <li><a href="#pedagogico" data-i18n="nav_pedagogico">Projeto Pedagógico</a></li>
+          <li><a href="#diaadia" data-i18n="nav_diaadia">O Dia a Dia</a></li>
+          <li><a href="#porque" data-i18n="nav_porque">Por que escolher</a></li>
+          <li><a href="#faq" data-i18n="nav_duvidas">Dúvidas</a></li>
+          <li><a class="btn btn-red btn-nav" href="#visita" data-i18n="nav_cta">Agende uma visita</a></li>
+        </ul>
+      </nav>
+      <div class="lang-switch" id="langswitch" role="group" aria-label="Idioma / Langue / Language">
+        <button type="button" data-lang="pt" class="ativo" lang="pt-BR">PT</button>
+        <button type="button" data-lang="fr" lang="fr">FR</button>
+        <button type="button" data-lang="en" lang="en">EN</button>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Abrir menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="topo">
+
+  <!-- HERO -->
+  <section class="hero">
+    <!-- doodles -->
+    <div class="doodle flutuante" style="top:90px;left:4%;width:54px;height:84px;--rot:-8deg">
+      <svg viewBox="0 0 40 64" fill="none"><path d="M20 2 L26 34 H14 Z M10 34 H30 M6 62 C12 48 28 48 34 62 M20 34 V46" stroke="#1E3C6D" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity=".5"/></svg>
+    </div>
+    <div class="doodle flutuante" style="top:60px;right:6%;width:46px;height:46px;--rot:10deg;animation-delay:1.2s">
+      <svg viewBox="0 0 40 40"><path d="M20 2 L24 16 L38 20 L24 24 L20 38 L16 24 L2 20 L16 16 Z" fill="#F4B942" opacity=".85"/></svg>
+    </div>
+    <div class="doodle flutuante" style="bottom:120px;left:42%;width:58px;height:34px;--rot:0deg;animation-delay:2s">
+      <svg viewBox="0 0 60 32" fill="none"><path d="M6 24 C2 24 2 16 9 16 C9 8 21 6 25 12 C28 4 44 5 45 14 C54 13 58 24 50 24 Z" stroke="#1E3C6D" stroke-width="2.4" stroke-linejoin="round" opacity=".4"/></svg>
+    </div>
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-badge reveal" data-i18n="hero_badge"><span class="flag"></span> Chancelada pelo governo francês</span>
+        <h1 class="reveal reveal-d1" data-i18n="hero_h1">Uma educação <span class="vermelha rabisco">trilíngue<svg viewBox="0 0 120 14" preserveAspectRatio="none"><path d="M3 10 Q 18 3, 34 8 T 64 8 T 94 7 T 117 9"/></svg></span> com olhar francês e abertura para o mundo</h1>
+        <p class="sub reveal reveal-d2" data-i18n="hero_sub">Um percurso internacional de excelência, com ensino em francês, português e inglês, para crianças que vão crescer com repertório intercultural e horizontes ampliados.</p>
+        <div class="hero-ctas reveal reveal-d3">
+          <a class="btn btn-red" href="#visita" data-i18n="hero_cta1">Agende uma visita</a>
+          <a class="btn btn-outline" href="#proposta" data-i18n="hero_cta2">Conheça a proposta</a>
+        </div>
+      </div>
+      <div class="hero-visual reveal reveal-d2">
+        <div class="postal">
+          <span class="fita"></span>
+          <span class="selo s1" data-i18n="postal_selo">Pioneira no Nordeste</span>
+          <div class="postal-cena" role="img" aria-label="Ilustração da Torre Eiffel com sol, nuvens e passarinhos">
+            <svg viewBox="0 0 400 240" xmlns="http://www.w3.org/2000/svg" fill="none">
+              <!-- sol -->
+              <circle cx="344" cy="42" r="19" fill="#F4B942"/>
+              <g stroke="#F4B942" stroke-width="3.5" stroke-linecap="round">
+                <path d="M344 10 v8 M344 66 v8 M312 42 h8 M368 42 h8 M321 19 l6 6 M361 59 l6 6 M367 19 l-6 6 M327 59 l-6 6"/>
+              </g>
+              <!-- nuvens -->
+              <path d="M52 64 c-9 0 -9 -13 2 -13 c1 -9 14 -11 19 -5 c4 -7 18 -6 19 4 c10 -1 13 14 3 14 Z" fill="#fff" stroke="#1E3C6D" stroke-width="2.2" opacity=".75"/>
+              <path d="M300 108 c-7 0 -7 -10 1 -10 c1 -7 11 -9 15 -4 c3 -5 14 -4 15 3 c8 -1 10 11 2 11 Z" fill="#fff" stroke="#1E3C6D" stroke-width="2" opacity=".6"/>
+              <!-- passarinhos -->
+              <g stroke="#1E3C6D" stroke-width="2.4" stroke-linecap="round" opacity=".65">
+                <path d="M86 36 q5 -6 10 0 M96 36 q5 -6 10 0"/>
+                <path d="M122 52 q4 -5 8 0 M130 52 q4 -5 8 0"/>
+              </g>
+              <!-- Torre Eiffel -->
+              <g stroke="#1E3C6D" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M200 24 V40"/>
+                <path d="M193 44 H207"/>
+                <path d="M193 44 C193 62 191 76 188 90"/>
+                <path d="M207 44 C207 62 209 76 212 90"/>
+                <path d="M186 100 C184 122 178 138 170 152"/>
+                <path d="M214 100 C216 122 222 138 230 152"/>
+                <path d="M168 162 C166 182 152 198 134 212"/>
+                <path d="M232 162 C234 182 248 198 266 212"/>
+                <path d="M170 212 C182 178 218 178 230 212"/>
+              </g>
+              <g stroke="#1E3C6D" stroke-width="2.4" stroke-linecap="round" opacity=".55">
+                <path d="M187 118 L213 132 M213 118 L187 132"/>
+                <path d="M172 176 L228 192 M228 176 L172 192"/>
+              </g>
+              <circle cx="200" cy="19" r="4.5" fill="#D82D37"/>
+              <rect x="179" y="90" width="42" height="9" rx="4.5" fill="#D82D37"/>
+              <rect x="157" y="152" width="86" height="9" rx="4.5" fill="#1E3C6D"/>
+              <!-- chão -->
+              <path d="M96 214 H304" stroke="#1E3C6D" stroke-width="3" stroke-linecap="round" stroke-dasharray="1 12" opacity=".5"/>
+            </svg>
+          </div>
+          <div class="postal-rodape">
+            <div class="msg" data-i18n="postal_msg">de Fortaleza<br>para o mundo ✈️</div>
+            <div class="carimbo"><b>Fortaleza</b><span>✈ Paris</span><span>2026</span></div>
+          </div>
+          <div class="balao b1">Bonjour&nbsp;!</div>
+          <div class="balao b2">Olá!</div>
+          <div class="balao b3">Hello!</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-faixa" id="marquee">
+      <span>Bonjour&nbsp;!</span><span class="estrela">✦</span><span class="vazado">Olá!</span><span class="estrela">✦</span><span>Hello!</span><span class="estrela">✦</span><span class="vazado">Bienvenue&nbsp;!</span><span class="estrela">✦</span><span>Bem-vindos!</span><span class="estrela">✦</span><span class="vazado">Welcome!</span><span class="estrela">✦</span>
+    </div>
+  </div>
+
+  <!-- PROPOSTA -->
+  <section id="proposta">
+    <div class="container proposta-grid">
+      <div class="reveal">
+        <span class="kicker" data-i18n="prop_kicker">✦ A proposta</span>
+        <h2 class="section-title" data-i18n="prop_title">Bem-vindos à Section Internationale Française do Colégio Christus!</h2>
+        <p data-i18n="prop_p1">A Seção Internacional Francesa do Colégio Christus, um percurso de educação trilíngue com a chancela do governo francês, é um projeto educacional pioneiro e único no Nordeste brasileiro. Aberta em 2026, combina a experiência pedagógica de 75 anos do Colégio com a excelência acadêmica do sistema educacional francês.</p>
+        <p data-i18n="prop_p2">O projeto tem um duplo objetivo: oferecer às famílias brasileiras uma oportunidade de educação internacional de alta qualidade e acolher famílias internacionais que buscam uma formação plurilíngue e multicultural.</p>
+        <p data-i18n="prop_p3">A formação é baseada nos programas oficiais do Ministério da Educação Nacional da França, garantindo aos alunos continuidade pedagógica com as demais instituições homologadas da rede AEFE no mundo e mobilidade acadêmica internacional. Ao mesmo tempo, a oferta complementar em português e inglês mantém o ensino plenamente compatível com o percurso escolar brasileiro.</p>
+      </div>
+      <div class="bento reveal reveal-d1">
+        <div class="bento-card">
+          <div class="bento-emoji">🎯</div>
+          <h4 data-i18n="bento1_h4">Excelência acadêmica</h4>
+          <p data-i18n="bento1_p">Busca constante pela qualidade das aprendizagens e uma tradição de resultados escolares amplamente reconhecidos.</p>
+        </div>
+        <div class="bento-card">
+          <div class="bento-emoji">🤝</div>
+          <h4 data-i18n="bento2_h4">Educação humanista</h4>
+          <p data-i18n="bento2_p">Uma concepção humanista, inclusiva e formadora, em sintonia com os valores da Éducation nationale française.</p>
+        </div>
+        <div class="bento-card">
+          <div class="bento-emoji">🌱</div>
+          <h4 data-i18n="bento3_h4">Formação integral</h4>
+          <p data-i18n="bento3_p">Ênfase no desenvolvimento da autonomia, do pensamento crítico e da abertura intercultural.</p>
+        </div>
+        <div class="bento-card">
+          <div class="bento-emoji">🌍</div>
+          <h4 data-i18n="bento4_h4">Mobilidade internacional</h4>
+          <p data-i18n="bento4_p">Continuidade pedagógica com a rede AEFE e progressão garantida no sistema educacional brasileiro.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJETO PEDAGÓGICO / IDIOMAS -->
+  <section id="pedagogico" class="secao-azulclaro">
+    <div class="doodle flutuante" style="top:50px;right:5%;width:44px;height:44px;--rot:12deg">
+      <svg viewBox="0 0 40 40"><path d="M20 2 L24 16 L38 20 L24 24 L20 38 L16 24 L2 20 L16 16 Z" fill="#D82D37" opacity=".5"/></svg>
+    </div>
+    <div class="container">
+      <span class="kicker reveal" data-i18n="ped_kicker">✦ O projeto pedagógico</span>
+      <h2 class="section-title reveal" data-i18n="ped_title">Imersão diária em <span class="rabisco">três idiomas<svg viewBox="0 0 120 14" preserveAspectRatio="none"><path d="M3 10 Q 18 3, 34 8 T 64 8 T 94 7 T 117 9"/></svg></span></h2>
+      <p class="lead reveal reveal-d1" data-i18n="ped_lead">Os ensinos são transversais, trilíngues e baseados nos programas da Éducation nationale française. A língua e a cultura francesas são utilizadas como alavanca para conduzir os alunos à excelência acadêmica.</p>
+
+      <div class="idiomas">
+        <div class="idioma reveal">
+          <span class="bandeira band-fr"></span>
+          <div class="pct" data-contar="60" data-sufixo="%">60%</div>
+          <h3 data-i18n="lang_fr_h3">Francês</h3>
+          <span class="horas" data-i18n="lang_fr_horas">cerca de 20h semanais</span>
+          <p data-i18n="lang_fr_p">Principal língua de ensino. A imersão diária conduz as crianças a compreender e usar o idioma de forma espontânea desde as primeiras semanas.</p>
+        </div>
+        <div class="idioma reveal reveal-d1">
+          <span class="bandeira band-br"></span>
+          <div class="pct" data-contar="30" data-sufixo="%">30%</div>
+          <h3 data-i18n="lang_pt_h3">Português</h3>
+          <span class="horas" data-i18n="lang_pt_horas">8h semanais</span>
+          <p data-i18n="lang_pt_p">Assegura a plena compatibilidade com o currículo brasileiro e o desenvolvimento de todas as competências previstas pela BNCC.</p>
+        </div>
+        <div class="idioma reveal reveal-d2">
+          <span class="bandeira band-en"></span>
+          <div class="pct" data-contar="10" data-sufixo="%">10%</div>
+          <h3 data-i18n="lang_en_h3">Inglês</h3>
+          <span class="horas" data-i18n="lang_en_horas">5 aulas semanais</span>
+          <p data-i18n="lang_en_p">O contato diário com o inglês contribui para uma experiência autenticamente multicultural desde o Infantil 3.</p>
+        </div>
+      </div>
+
+      <div class="barra reveal" id="barra" role="img" aria-label="Distribuição do tempo de ensino: 60% francês, 30% português, 10% inglês">
+        <div class="b-fr"></div><div class="b-pt"></div><div class="b-en"></div>
+      </div>
+      <div class="barra-leg reveal">
+        <span data-i18n="leg_fr"><span class="ponto" style="background:var(--azul)"></span>Francês · 60% do tempo</span>
+        <span data-i18n="leg_pt"><span class="ponto" style="background:var(--vermelho)"></span>Português · 30% do tempo</span>
+        <span data-i18n="leg_en"><span class="ponto" style="background:var(--amarelo)"></span>Inglês · 10% do tempo</span>
+      </div>
+
+      <div class="ped-grid">
+        <div class="ped-card reveal">
+          <span class="emoji">🎨</span>
+          <h3 data-i18n="ped1_h3">Aprendizagem transversal e desenvolvimento integral</h3>
+          <p data-i18n="ped1_p">O desenvolvimento das crianças acontece de forma integrada, por meio da arte, da musicalização, do esporte e de propostas que estimulam criatividade, raciocínio, linguagem e socialização, em sintonia com a école maternelle francesa.</p>
+        </div>
+        <div class="ped-card reveal reveal-d1">
+          <span class="emoji">🗼</span>
+          <h3 data-i18n="ped2_h3">O patrimônio cultural francês como sala de aula</h3>
+          <p data-i18n="ped2_p">O trabalho pedagógico parte de grandes monumentos parisienses (Torre Eiffel, Arco do Triunfo, Notre-Dame), de autores como Saint-Exupéry, Perrault e La Fontaine, e de pintores como Monet, Cézanne e Gauguin, sempre em diálogo com as riquezas da cultura brasileira.</p>
+        </div>
+        <div class="ped-card reveal">
+          <span class="emoji">🧩</span>
+          <h3 data-i18n="ped3_h3">Vivências lúdicas e significativas</h3>
+          <p data-i18n="ped3_p">Desde a Educação Infantil, atividades lúdicas e transversais reúnem diversas áreas do conhecimento em uma única vivência, proporcionando um aprendizado dinâmico, global e repleto de significado.</p>
+        </div>
+        <div class="ped-card reveal reveal-d1">
+          <span class="emoji">👩‍🏫</span>
+          <h3 data-i18n="ped4_h3">Excelência docente com padrão internacional</h3>
+          <p data-i18n="ped4_p">Professores franceses concursados, com ampla experiência no sistema educacional da França, professores brasileiros bilíngues qualificados e a sólida equipe de especialistas do Colégio Christus.</p>
+        </div>
+      </div>
+
+      <div style="margin-top:80px">
+        <h2 class="section-title reveal" style="font-size:clamp(1.6rem,3vw,2.2rem)" data-i18n="vida_title">Um projeto para toda a vida 🚀</h2>
+        <p class="lead reveal" data-i18n="vida_lead">A oferta será ampliada gradualmente até o Ensino Médio, culminando na obtenção do Baccalauréat francês, um diploma de excelência que garante acesso às principais universidades da Europa e do mundo.</p>
+        <div class="jornada">
+          <div class="jornada-linha"></div>
+          <div class="jornada-grid">
+            <div class="j-step destaque reveal">
+              <div class="j-dot">2026</div>
+              <h4 data-i18n="j1_h4">Início da Seção</h4>
+              <p data-i18n="j1_p">Infantil 3 (Petite Section) e Infantil 4 (Moyenne Section) nas sedes Silva Paulet e Dionísio Torres.</p>
+            </div>
+            <div class="j-step reveal reveal-d1">
+              <div class="j-dot">2027</div>
+              <h4 data-i18n="j2_h4">Novas turmas</h4>
+              <p data-i18n="j2_p">Abertura do Infantil 5 (Grande Section) e do 1º ano do Ensino Fundamental (Cours Préparatoire).</p>
+            </div>
+            <div class="j-step reveal reveal-d2">
+              <div class="j-dot">···</div>
+              <h4 data-i18n="j3_h4">Expansão gradual</h4>
+              <p data-i18n="j3_p">Ampliação progressiva da oferta, série a série, até o Ensino Médio.</p>
+            </div>
+            <div class="j-step destaque reveal reveal-d3">
+              <div class="j-dot">BAC</div>
+              <h4 data-i18n="j4_h4">Baccalauréat francês</h4>
+              <p data-i18n="j4_p">Diploma de excelência com acesso às principais universidades da Europa e do mundo.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DIA A DIA -->
+  <section id="diaadia">
+    <div class="doodle flutuante" style="top:70px;right:8%;width:50px;height:50px;--rot:-6deg">
+      <svg viewBox="0 0 44 44" fill="none"><circle cx="22" cy="22" r="14" stroke="#F4B942" stroke-width="3"/><path d="M22 2 V8 M22 36 V42 M2 22 H8 M36 22 H42 M8 8 L12 12 M36 8 L32 12 M8 36 L12 32 M36 36 L32 32" stroke="#F4B942" stroke-width="3" stroke-linecap="round"/></svg>
+    </div>
+    <div class="container dia-grid">
+      <div>
+        <span class="kicker reveal" data-i18n="dia_kicker">✦ O dia a dia</span>
+        <h2 class="section-title reveal" data-i18n="dia_title">Como é o dia das crianças na Seção?</h2>
+        <ul class="rotina">
+          <li class="reveal">
+            <div class="hora">👋</div>
+            <div><h4 data-i18n="r1_h4">Acolhida e roda de conversa</h4><p data-i18n="r1_p">As manhãs começam com a acolhida, junto com as outras crianças do Colégio Christus. Em seguida, a roda de conversa em sala: as crianças se expressam, ampliam o vocabulário e contam em francês.</p></div>
+          </li>
+          <li class="reveal">
+            <div class="hora">✏️</div>
+            <div><h4 data-i18n="r2_h4">Atividades da manhã</h4><p data-i18n="r2_p">Atividades voltadas ao desenvolvimento da linguagem oral, da linguagem escrita e das competências matemáticas.</p></div>
+          </li>
+          <li class="reveal">
+            <div class="hora">🍎</div>
+            <div><h4 data-i18n="r3_h4">Lanche e recreação</h4><p data-i18n="r3_p">Depois das atividades, um lanche bem merecido e um momento de recreação.</p></div>
+          </li>
+          <li class="reveal">
+            <div class="hora">⚽</div>
+            <div><h4 data-i18n="r4_h4">Inglês, português e educação física</h4><p data-i18n="r4_p">O final da manhã é dividido entre as aulas de inglês, português e educação física.</p></div>
+          </li>
+          <li class="reveal">
+            <div class="hora">🎨</div>
+            <div><h4 data-i18n="r5_h4">Tarde criativa</h4><p data-i18n="r5_p">Aulas de português e atividades lúdicas e criativas: música, exploração e construção, jogos em grupo.</p></div>
+          </li>
+          <li class="reveal">
+            <div class="hora">🎒</div>
+            <div><h4 data-i18n="r6_h4">Retorno para casa</h4><p data-i18n="r6_p">As crianças voltam para casa levando uma rica bagagem de aprendizagens desenvolvidas nos três idiomas.</p></div>
+          </li>
+        </ul>
+      </div>
+      <div class="polaroides reveal reveal-d1">
+        <figure class="polaroid">
+          <div class="ph">📷<small data-i18n="inserir_foto">inserir foto</small></div>
+          <figcaption data-i18n="pol1">roda de conversa em francês</figcaption>
+        </figure>
+        <figure class="polaroid">
+          <div class="ph">🎵<small data-i18n="inserir_foto">inserir foto</small></div>
+          <figcaption data-i18n="pol2">musicalização</figcaption>
+        </figure>
+        <figure class="polaroid">
+          <div class="ph">⚽<small data-i18n="inserir_foto">inserir foto</small></div>
+          <figcaption data-i18n="pol3">recreação e esporte</figcaption>
+        </figure>
+        <figure class="polaroid">
+          <div class="ph">🖍️<small data-i18n="inserir_foto">inserir foto</small></div>
+          <figcaption data-i18n="pol4">ateliê de artes</figcaption>
+        </figure>
+        <figure class="polaroid">
+          <div class="ph">📚<small data-i18n="inserir_foto">inserir foto</small></div>
+          <figcaption data-i18n="pol5">contação de histórias</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- POR QUE ESCOLHER -->
+  <section id="porque" class="secao-azul">
+    <div class="doodle flutuante" style="top:60px;right:7%;width:44px;height:44px;--rot:8deg">
+      <svg viewBox="0 0 40 40"><path d="M20 2 L24 16 L38 20 L24 24 L20 38 L16 24 L2 20 L16 16 Z" fill="#F4B942" opacity=".9"/></svg>
+    </div>
+    <div class="container">
+      <span class="kicker reveal" data-i18n="por_kicker">✦ Por que escolher</span>
+      <h2 class="section-title reveal" data-i18n="por_title">Por que escolher a Section Internationale Française no Colégio Christus?</h2>
+      <div class="motivos">
+        <div class="motivo reveal">
+          <div class="emoji">🏛️</div>
+          <h3 data-i18n="m1_h3">Tradição e excelência</h3>
+          <p data-i18n="m1_p">Colégio Christus: 75 anos de destaque na educação brasileira.</p>
+        </div>
+        <div class="motivo reveal reveal-d1">
+          <div class="emoji">🇫🇷</div>
+          <h3 data-i18n="m2_h3">Projeto único e reconhecido</h3>
+          <p data-i18n="m2_p">Primeira Section Internationale Française no Nordeste, implementada em parceria oficial com o governo francês.</p>
+        </div>
+        <div class="motivo reveal reveal-d2">
+          <div class="emoji">🗣️</div>
+          <h3 data-i18n="m3_h3">Três idiomas desde cedo</h3>
+          <p data-i18n="m3_p">Francês, português e inglês integrados no dia a dia escolar, estimulando o desenvolvimento cognitivo, a criatividade e as habilidades comunicativas.</p>
+        </div>
+        <div class="motivo reveal">
+          <div class="emoji">🎓</div>
+          <h3 data-i18n="m4_h3">Formação global e sólida</h3>
+          <p data-i18n="m4_p">Currículo internacional francês aliado aos valores acadêmicos e culturais do Colégio Christus.</p>
+        </div>
+        <div class="motivo reveal reveal-d1">
+          <div class="emoji">💙</div>
+          <h3 data-i18n="m5_h3">Ambiente acolhedor e estimulante</h3>
+          <p data-i18n="m5_p">Turmas pequenas, professores experientes e infraestrutura de excelência.</p>
+        </div>
+        <div class="motivo reveal reveal-d2">
+          <div class="emoji">✈️</div>
+          <h3 data-i18n="m6_h3">Passaporte para o futuro</h3>
+          <p data-i18n="m6_p">Mobilidade acadêmica nacional e na rede das escolas francesas no mundo, com acesso facilitado às melhores universidades internacionais e brasileiras.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COORDENADOR -->
+  <section id="coordenador">
+    <div class="container coord-grid">
+      <figure class="coord-polaroid reveal">
+        <div class="ph">👨‍🏫<small data-i18n="inserir_foto_coord">inserir foto do coordenador</small></div>
+        <figcaption>Benjamin Hugues</figcaption>
+      </figure>
+      <div class="coord-texto">
+        <span class="kicker reveal" data-i18n="coord_kicker">✦ Le mot du coordinateur</span>
+        <h2 class="section-title reveal" data-i18n="coord_title">A palavra do coordenador</h2>
+        <p class="reveal" data-i18n="coord_p1">Prezadas famílias, prezados alunos,</p>
+        <p class="reveal" data-i18n="coord_p2">Com mais de 15 anos de experiência de ensino na França e em Portugal, tive o prazer de assumir o cargo de coordenador da Seção Internacional Francesa do Colégio Christus no início de 2026. Este magnífico projeto reúne tudo o que me inspira: transmitir, compartilhar, formar.</p>
+        <blockquote class="reveal" data-i18n="coord_quote">É impressionante ver nossos alunos, após apenas algumas semanas, começarem a compreender o francês, mas também e sobretudo a utilizá-lo de forma espontânea.</blockquote>
+        <p class="reveal" data-i18n="coord_p3">O modelo educacional francês é uma riqueza. Ele combina excelência acadêmica, multilinguismo e abertura cultural. Aqui em Fortaleza, esse modelo se integra à língua e à cultura brasileiras, mas também à identidade do Colégio Christus.</p>
+        <p class="reveal" data-i18n="coord_p4">Esse dinamismo me motiva a construir com vocês um projeto sólido, com toques cearenses e franceses, multicultural e ambicioso, para o sucesso e o desenvolvimento de nossos alunos. Isso será consolidado com a obtenção, esperamos, da homologação da Agência de Ensino do Francês no Exterior em 2027.</p>
+        <p class="reveal" data-i18n="coord_p5">Estamos à disposição para conversar com vocês, apresentar nosso projeto com mais detalhes e propor dias de experiência em nossas salas de aula. Teremos o maior prazer em recebê-los, juntamente com seus filhos, em nossa Seção Internacional Francesa.</p>
+        <span class="abientot reveal">À bientôt !</span>
+        <div class="assinatura reveal">
+          <div class="nome">Benjamin Hugues</div>
+          <div class="cargo">Coordinateur de la Section Internationale Française</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AEFE -->
+  <section id="aefe" class="secao-azulclaro">
+    <div class="container aefe-grid">
+      <div class="aefe-texto">
+        <span class="kicker reveal" data-i18n="aefe_kicker">✦ Sobre a rede AEFE</span>
+        <h2 class="section-title reveal" data-i18n="aefe_title">600 escolas francesas no mundo 🌍</h2>
+        <p class="reveal" data-i18n="aefe_p1">A Agence de l'Enseignement du Français à l'Étranger (AEFE) é o órgão do governo francês que, sob a tutela do Ministro da Europa e das Relações Exteriores, coordena a rede de estabelecimentos de ensino francês no mundo. É a maior rede de escolas estrangeiras do planeta.</p>
+        <p class="reveal" data-i18n="aefe_p2">No Brasil existem, até agora, apenas três escolas francesas: o Lycée Molière no Rio de Janeiro, o Lycée François Mitterrand em Brasília e o Lycée International Français de São Paulo.</p>
+        <p class="reveal" data-i18n="aefe_p3">Para mais informações, acesse <a class="link-ext" href="https://www.aefe.fr" target="_blank" rel="noopener">www.aefe.fr</a></p>
+      </div>
+      <div class="aefe-stats">
+        <div class="aefe-stat reveal"><div class="num" data-contar="600">600</div><div class="lab" data-i18n="aefe_lab1">estabelecimentos de ensino</div></div>
+        <div class="aefe-stat reveal reveal-d1"><div class="num" data-contar="138">138</div><div class="lab" data-i18n="aefe_lab2">países</div></div>
+        <div class="aefe-stat reveal reveal-d2"><div class="num"><span data-contar="398">398</span> <span data-i18n="aefe_mil">mil</span></div><div class="lab" data-i18n="aefe_lab3">alunos na rede em 2025</div></div>
+        <div class="aefe-stat cheia reveal reveal-d3"><div class="num">SIF Christus</div><div class="lab" data-i18n="aefe_lab4">a caminho de se tornar a 1ª do Nordeste brasileiro</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SISTEMA FRANCÊS -->
+  <section id="sistema">
+    <div class="container">
+      <span class="kicker reveal" data-i18n="sis_kicker">✦ O sistema escolar francês</span>
+      <h2 class="section-title reveal" data-i18n="sis_title">Da <span class="rabisco">maternelle<svg viewBox="0 0 120 14" preserveAspectRatio="none"><path d="M3 10 Q 18 3, 34 8 T 64 8 T 94 7 T 117 9"/></svg></span> ao baccalauréat</h2>
+      <p class="lead reveal" data-i18n="sis_lead">Os ciclos de aprendizagem do sistema escolar francês acompanham o aluno da Educação Infantil até o diploma de conclusão dos estudos.</p>
+      <div class="ciclos">
+        <div class="ciclo reveal">
+          <span class="num" data-i18n="c_num1">Ciclo 1</span>
+          <h4 data-i18n="c1_h4">Maternelle (Ensino Infantil)</h4>
+          <p data-i18n="c1_p">Escolaridade obrigatória na França a partir dos 3 anos. Inclui Petite, Moyenne e Grande Section (Infantil 3, 4 e 5).</p>
+        </div>
+        <div class="ciclo reveal reveal-d1">
+          <span class="num" data-i18n="c_num2">Ciclo 2</span>
+          <h4 data-i18n="c2_h4">Aprendizagens fundamentais</h4>
+          <p data-i18n="c2_p">Séries CP, CE1 e CE2 (1º ao 3º ano). Surgem educação moral e cívica, matemática, descoberta do mundo, artes e educação física.</p>
+        </div>
+        <div class="ciclo reveal reveal-d2">
+          <span class="num" data-i18n="c_num3">Ciclo 3</span>
+          <h4 data-i18n="c3_h4">Consolidação</h4>
+          <p data-i18n="c3_p">Séries CM1, CM2 e 6ème (4º ao 6º ano). Destaque para literatura, história, geografia e ciências experimentais.</p>
+        </div>
+        <div class="ciclo reveal reveal-d3">
+          <span class="num" data-i18n="c_num4">Ciclo 4</span>
+          <h4 data-i18n="c4_h4">Aprofundamento (Collège)</h4>
+          <p data-i18n="c4_p">Séries 5ème, 4ème e 3ème (7º ao 9º ano), encerrando o Ensino Fundamental II.</p>
+        </div>
+        <div class="ciclo reveal reveal-d3">
+          <span class="num" data-i18n="c_num5">Lycée</span>
+          <h4 data-i18n="c5_h4">Ensino Médio</h4>
+          <p data-i18n="c5_p">Seconde, Première e Terminale, até a obtenção do diploma de conclusão dos estudos: o Baccalauréat.</p>
+        </div>
+      </div>
+
+      <details class="tabela-eq reveal">
+        <summary data-i18n="tab_summary">Tabela de equivalência entre os níveis de ensino na França e no Brasil</summary>
+        <div class="eq-wrap">
+          <table class="eq">
+            <thead><tr><th data-i18n="th_fr">Sistema francês</th><th data-i18n="th_br">Sistema brasileiro</th><th data-i18n="th_etapa">Etapa</th></tr></thead>
+            <tbody>
+              <tr><td>TPS (Toute Petite Section)</td><td>Infantil 2</td><td data-i18n="etapa_inf">Educação Infantil</td></tr>
+              <tr><td>PS (Petite Section)</td><td>Infantil 3</td><td data-i18n="etapa_inf">Educação Infantil</td></tr>
+              <tr><td>MS (Moyenne Section)</td><td>Infantil 4</td><td data-i18n="etapa_inf">Educação Infantil</td></tr>
+              <tr><td>GS (Grande Section)</td><td>Infantil 5</td><td data-i18n="etapa_inf">Educação Infantil</td></tr>
+              <tr><td>CP (Cours Préparatoire)</td><td>1º ano</td><td data-i18n="etapa_ef1">Ensino Fundamental I</td></tr>
+              <tr><td>CE1 (Cours élémentaire 1)</td><td>2º ano</td><td data-i18n="etapa_ef1">Ensino Fundamental I</td></tr>
+              <tr><td>CE2 (Cours élémentaire 2)</td><td>3º ano</td><td data-i18n="etapa_ef1">Ensino Fundamental I</td></tr>
+              <tr><td>CM1 (Cours Moyen 1)</td><td>4º ano</td><td data-i18n="etapa_ef1">Ensino Fundamental I</td></tr>
+              <tr><td>CM2 (Cours Moyen 2)</td><td>5º ano</td><td data-i18n="etapa_ef1">Ensino Fundamental I</td></tr>
+              <tr><td>6ème (sixième)</td><td>6º ano</td><td data-i18n="etapa_ef2">Ensino Fundamental II</td></tr>
+              <tr><td>5ème (cinquième)</td><td>7º ano</td><td data-i18n="etapa_ef2">Ensino Fundamental II</td></tr>
+              <tr><td>4ème (quatrième)</td><td>8º ano</td><td data-i18n="etapa_ef2">Ensino Fundamental II</td></tr>
+              <tr><td>3ème (troisième)</td><td>9º ano</td><td data-i18n="etapa_ef2">Ensino Fundamental II</td></tr>
+              <tr><td>2nde (seconde)</td><td>1ª série</td><td data-i18n="etapa_em">Ensino Médio</td></tr>
+              <tr><td>1ère (première)</td><td>2ª série</td><td data-i18n="etapa_em">Ensino Médio</td></tr>
+              <tr><td>Terminale</td><td>3ª série</td><td data-i18n="etapa_em">Ensino Médio</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="secao-azulclaro">
+    <div class="container">
+      <div style="text-align:center">
+        <span class="kicker reveal" data-i18n="faq_kicker">✦ Perguntas frequentes</span>
+        <h2 class="section-title reveal" data-i18n="faq_title">Dúvidas frequentes dos pais</h2>
+      </div>
+      <div class="faq-list">
+
+        <details class="faq reveal">
+          <summary data-i18n="q1">A partir de qual idade a criança pode ingressar na Seção Internacional Francesa?</summary>
+          <div class="faq-body" data-i18n="a1"><p>A partir de 3 anos (Petite Section / Infantil 3).</p></div>
+        </details>
+
+        <details class="faq reveal">
+          <summary data-i18n="q2">Para quais séries a Seção Internacional Francesa está disponível?</summary>
+          <div class="faq-body" data-i18n="a2">
+            <p>A Seção iniciou suas atividades em 2026 com as turmas de:</p>
+            <ul>
+              <li>Petite Section (Infantil 3);</li>
+              <li>Moyenne Section (Infantil 4).</li>
+            </ul>
+            <p>Em 2027, serão abertas também as turmas de:</p>
+            <ul>
+              <li>Grande Section (Infantil 5);</li>
+              <li>CP (Cours Préparatoire, equivalente ao 1º ano do Ensino Fundamental francês).</li>
+            </ul>
+            <p>A expansão da SIF até o fim do Ensino Médio ocorrerá progressivamente nos próximos anos.</p>
+          </div>
+        </details>
+
+        <details class="faq reveal">
+          <summary data-i18n="q3">Em quais unidades do Colégio Christus funciona?</summary>
+          <div class="faq-body" data-i18n="a3"><p>A Seção Internacional Francesa funciona nas sedes Silva Paulet e Dionísio Torres.</p></div>
+        </details>
+
+        <details class="faq reveal">
+          <summary data-i18n="q4">Quais são os horários da Seção Internacional Francesa?</summary>
+          <div class="faq-body" data-i18n="a4">
+            <table class="horarios">
+              <tr><td>Segunda, quarta e sexta</td><td>7h20 às 17h30 (intervalo do almoço de 11h30 às 13h30)</td></tr>
+              <tr><td>Terça e quinta</td><td>7h20 às 11h30</td></tr>
+            </table>
+          </div>
+        </details>
+
+        <details class="faq reveal">
+          <summary data-i18n="q5">Gostaria de matricular o meu filho. Como devo proceder?</summary>
+          <div class="faq-body" data-i18n="a5"><p>Agende uma visita ou reunião com a coordenação da Seção Internacional Francesa para que possamos conhecer um pouco mais sobre o seu filho ou filha e o projeto da família.</p></div>
+        </details>
+
+        <details class="faq reveal">
+          <summary data-i18n="q6">Meu filho precisa saber francês antes de começar as aulas?</summary>
+          <div class="faq-body" data-i18n="a6">
+            <p>Nas turmas de Infantil 3 e Infantil 4 (Petite Section e Moyenne Section), é possível iniciar sem conhecimento prévio de francês. Nessa fase, a aprendizagem ocorre de forma natural e progressiva, por meio da imersão linguística no cotidiano escolar.</p>
+            <p>A partir do Infantil 5 (Grande Section), recomenda-se que a criança já tenha algum contato prévio com a língua francesa. No Ensino Fundamental, conhecimentos prévios de francês são necessários para ingresso. Por isso, o Colégio Christus oferece cursos de francês para alunos que desejam se preparar para uma futura integração à SIF, as chamadas "entradas laterais".</p>
+          </div>
+        </details>
+
+        <details class="faq reveal">
+          <summary data-i18n="q7">Em que nível se começa a aprender inglês?</summary>
+          <div class="faq-body" data-i18n="a7"><p>O ensino em inglês é uma parte essencial deste projeto trilíngue. Por isso, desde o Infantil 3 (Petite Section), as crianças têm 5 aulas semanais de inglês.</p></div>
+        </details>
+
+        <details class="faq reveal">
+          <summary data-i18n="q8">Meu filho não vai se confundir com três idiomas?</summary>
+          <div class="faq-body" data-i18n="a8">
+            <p>Não. Crianças pequenas possuem grande capacidade de desenvolver diferentes idiomas simultaneamente, especialmente em ambientes de imersão bem estruturados.</p>
+            <p>Na Seção Internacional Francesa, cada língua ocupa espaços e momentos pedagógicos específicos, o que favorece uma aprendizagem natural, organizada e significativa. O contato diário com o francês, o português e o inglês contribui para o desenvolvimento cognitivo, da flexibilidade mental, da criatividade e da abertura intercultural. Diversos estudos mostram que o plurilinguismo na infância pode trazer benefícios duradouros para a aprendizagem e para o desenvolvimento pessoal e social.</p>
+          </div>
+        </details>
+
+        <details class="faq reveal">
+          <summary data-i18n="q9">A Seção Internacional Francesa segue as exigências do currículo brasileiro?</summary>
+          <div class="faq-body" data-i18n="a9">
+            <p>Sim. A Seção segue simultaneamente as exigências do currículo brasileiro e as orientações pedagógicas da Éducation nationale française.</p>
+            <p>As aulas em português garantem plena compatibilidade com o sistema educacional brasileiro, assegurando que os alunos desenvolvam todas as competências previstas pela BNCC. Ao mesmo tempo, os alunos têm acesso ao enriquecimento linguístico e cultural proporcionado pelo currículo francês e a oportunidades de mobilidade acadêmica internacional em outras escolas francesas no mundo.</p>
+          </div>
+        </details>
+
+        <details class="faq reveal">
+          <summary data-i18n="q10">A Seção Internacional Francesa é indicada apenas para famílias francófonas?</summary>
+          <div class="faq-body" data-i18n="a10">
+            <p>Não. A SIF foi concebida tanto para famílias já ligadas à cultura francófona quanto para famílias brasileiras interessadas em oferecer aos filhos uma educação internacional, plurilíngue e intercultural.</p>
+            <p>Não é necessário que os pais falem francês em casa. Existem mecanismos de apoio pedagógico para admissão e integração de alunos sem conhecimento prévio da língua francesa.</p>
+          </div>
+        </details>
+
+        <details class="faq reveal">
+          <summary data-i18n="q11">A Seção Internacional Francesa possui um vínculo oficial com a França?</summary>
+          <div class="faq-body" data-i18n="a11">
+            <p>Sim. O projeto foi desenvolvido em cooperação com a Agence pour l'enseignement français à l'étranger (AEFE) e com apoio das autoridades diplomáticas francesas no Brasil.</p>
+            <p>O objetivo do Colégio Christus é avançar progressivamente, até o Ensino Médio, no processo de homologação da Seção Internacional Francesa junto às autoridades educacionais francesas.</p>
+          </div>
+        </details>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="cta-final" id="visita">
+    <div class="doodle flutuante" style="top:50px;left:8%;width:50px;height:50px;--rot:-10deg">
+      <svg viewBox="0 0 40 40"><path d="M20 2 L24 16 L38 20 L24 24 L20 38 L16 24 L2 20 L16 16 Z" fill="#fff" opacity=".35"/></svg>
+    </div>
+    <div class="doodle flutuante" style="bottom:60px;right:9%;width:60px;height:36px;--rot:6deg;animation-delay:1.4s">
+      <svg viewBox="0 0 60 32" fill="none"><path d="M6 24 C2 24 2 16 9 16 C9 8 21 6 25 12 C28 4 44 5 45 14 C54 13 58 24 50 24 Z" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" opacity=".4"/></svg>
+    </div>
+    <div class="container">
+      <span class="cta-mao reveal" data-i18n="cta_mao">on vous attend ! ✨</span>
+      <h2 class="reveal" data-i18n="cta_title">Venha conhecer a Seção Internacional Francesa</h2>
+      <p class="reveal" data-i18n="cta_p">Agende uma visita com a coordenação para conhecer o projeto de perto, conversar sobre o percurso do seu filho e viver um dia de experiência em nossas salas de aula.</p>
+      <a class="btn btn-white reveal" href="#" id="btn-agendar" data-i18n="cta_btn">Agendar visita com a coordenação</a>
+      <div class="sedes reveal">
+        <div class="sede" data-i18n="sede1">📍 Sede Silva Paulet<small>Fortaleza, CE</small></div>
+        <div class="sede" data-i18n="sede2">📍 Sede Dionísio Torres<small>Fortaleza, CE</small></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <img class="f-sif" src="assets/logo-sif.png" alt="Seção Internacional Francesa Christus">
+        <img class="f-christus" src="assets/logo-christus-branca.png" alt="Colégio Christus">
+      </div>
+      <div>
+        <h4 data-i18n="f_nav_title">Navegação</h4>
+        <ul>
+          <li><a href="#proposta" data-i18n="f_nav1">A Proposta</a></li>
+          <li><a href="#pedagogico" data-i18n="f_nav2">Projeto Pedagógico</a></li>
+          <li><a href="#diaadia" data-i18n="f_nav3">O Dia a Dia</a></li>
+          <li><a href="#porque" data-i18n="f_nav4">Por que escolher</a></li>
+          <li><a href="#faq" data-i18n="f_nav5">Perguntas frequentes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="f_info_title">Informações</h4>
+        <ul>
+          <li data-i18n="f_info1">Sedes Silva Paulet e Dionísio Torres</li>
+          <li data-i18n="f_info2">Fortaleza, Ceará</li>
+          <li><a href="https://www.aefe.fr" target="_blank" rel="noopener" data-i18n="f_info3">Rede AEFE (www.aefe.fr)</a></li>
+          <li><a href="https://www.christus.com.br" target="_blank" rel="noopener">www.christus.com.br</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy" data-i18n="f_copy">© 2026 Colégio Christus. Seção Internacional Francesa. Todos os direitos reservados.</div>
+  </div>
+</footer>
+
+<script>
+  // menu mobile
+  const hamburger=document.getElementById('hamburger');
+  const menu=document.getElementById('menu');
+  hamburger.addEventListener('click',()=>menu.classList.toggle('aberto'));
+  menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>menu.classList.remove('aberto')));
+
+  // marquee: duplica o conteúdo para loop contínuo
+  const faixa=document.getElementById('marquee');
+  faixa.innerHTML+=faixa.innerHTML;
+
+  const reduzMov=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // contadores animados
+  function contar(el){
+    const fim=parseInt(el.dataset.contar,10);
+    const sufixo=el.dataset.sufixo||'';
+    if(reduzMov){el.textContent=fim+sufixo;return}
+    const dur=1300,t0=performance.now();
+    function passo(t){
+      const p=Math.min((t-t0)/dur,1);
+      const suave=1-Math.pow(1-p,3);
+      el.textContent=Math.round(fim*suave)+sufixo;
+      if(p<1)requestAnimationFrame(passo);
+    }
+    requestAnimationFrame(passo);
+  }
+
+  // reveal por scroll + gatilhos
+  const io=new IntersectionObserver(entradas=>{
+    entradas.forEach(e=>{
+      if(!e.isIntersecting)return;
+      e.target.classList.add('visivel');
+      e.target.querySelectorAll('[data-contar]:not(.contado)').forEach(el=>{el.classList.add('contado');contar(el)});
+      if(e.target.matches('[data-contar]')&&!e.target.classList.contains('contado')){e.target.classList.add('contado');contar(e.target)}
+      if(e.target.id==='barra')e.target.classList.add('ativa');
+      io.unobserve(e.target);
+    });
+  },{threshold:.18});
+  document.querySelectorAll('.reveal,#barra').forEach(el=>io.observe(el));
+</script>
+
+<script>
+(function(){
+  var I18N={
+    fr:{
+    "nav_proposta":`Le projet`,
+    "nav_pedagogico":`Projet pédagogique`,
+    "nav_diaadia":`Le quotidien`,
+    "nav_porque":`Pourquoi nous choisir`,
+    "nav_duvidas":`FAQ`,
+    "nav_cta":`Prendre rendez-vous`,
+    "hero_badge":`<span class="flag"></span> Homologuée par le gouvernement français`,
+    "hero_h1":`Une éducation <span class="vermelha rabisco">trilingue<svg viewBox="0 0 120 14" preserveAspectRatio="none"><path d="M3 10 Q 18 3, 34 8 T 64 8 T 94 7 T 117 9"/></svg></span> au regard français, ouverte sur le monde`,
+    "hero_sub":`Un parcours international d'excellence, avec un enseignement en français, portugais et anglais, pour des enfants qui grandiront avec un répertoire interculturel et des horizons élargis.`,
+    "hero_cta1":`Prendre rendez-vous`,
+    "hero_cta2":`Découvrir le projet`,
+    "postal_selo":`Pionnière dans le Nordeste`,
+    "postal_msg":`de Fortaleza<br>vers le monde ✈️`,
+    "prop_kicker":`✦ Le projet`,
+    "prop_title":`Bienvenue à la Section Internationale Française du Colégio Christus !`,
+    "prop_p1":`La Section Internationale Française du Colégio Christus, un parcours d'éducation trilingue homologué par le gouvernement français, est un projet éducatif pionnier et unique dans le Nordeste brésilien. Ouverte en 2026, elle conjugue les 75 ans d'expérience pédagogique du Colégio et l'excellence académique du système éducatif français.`,
+    "prop_p2":`Le projet poursuit un double objectif : offrir aux familles brésiliennes une éducation internationale de haute qualité et accueillir les familles internationales en quête d'une formation plurilingue et multiculturelle.`,
+    "prop_p3":`La formation s'appuie sur les programmes officiels du Ministère de l'Éducation nationale française, garantissant aux élèves une continuité pédagogique avec les autres établissements homologués du réseau AEFE dans le monde et une mobilité académique internationale. Parallèlement, l'offre complémentaire en portugais et en anglais maintient l'enseignement pleinement compatible avec le parcours scolaire brésilien.`,
+    "bento1_h4":`Excellence académique`,
+    "bento1_p":`Une recherche constante de la qualité des apprentissages et une tradition de résultats scolaires largement reconnus.`,
+    "bento2_h4":`Éducation humaniste`,
+    "bento2_p":`Une conception humaniste, inclusive et formatrice, en accord avec les valeurs de l'Éducation nationale française.`,
+    "bento3_h4":`Formation intégrale`,
+    "bento3_p":`L'accent mis sur le développement de l'autonomie, de l'esprit critique et de l'ouverture interculturelle.`,
+    "bento4_h4":`Mobilité internationale`,
+    "bento4_p":`Une continuité pédagogique avec le réseau AEFE et une progression garantie dans le système éducatif brésilien.`,
+    "ped_kicker":`✦ Le projet pédagogique`,
+    "ped_title":`Immersion quotidienne en <span class="rabisco">trois langues<svg viewBox="0 0 120 14" preserveAspectRatio="none"><path d="M3 10 Q 18 3, 34 8 T 64 8 T 94 7 T 117 9"/></svg></span>`,
+    "ped_lead":`Les enseignements sont transversaux, trilingues et fondés sur les programmes de l'Éducation nationale française. La langue et la culture françaises servent de levier pour conduire les élèves vers l'excellence académique.`,
+    "lang_fr_h3":`Français`,
+    "lang_fr_horas":`environ 20 h par semaine`,
+    "lang_fr_p":`Principale langue d'enseignement. L'immersion quotidienne amène les enfants à comprendre et à utiliser la langue de façon spontanée dès les premières semaines.`,
+    "lang_pt_h3":`Portugais`,
+    "lang_pt_horas":`8 h par semaine`,
+    "lang_pt_p":`Assure la pleine compatibilité avec le programme brésilien et le développement de toutes les compétences prévues par la BNCC.`,
+    "lang_en_h3":`Anglais`,
+    "lang_en_horas":`5 cours par semaine`,
+    "lang_en_p":`Le contact quotidien avec l'anglais contribue à une expérience authentiquement multiculturelle dès la Petite Section.`,
+    "leg_fr":`<span class="ponto" style="background:var(--azul)"></span>Français · 60 % du temps`,
+    "leg_pt":`<span class="ponto" style="background:var(--vermelho)"></span>Portugais · 30 % du temps`,
+    "leg_en":`<span class="ponto" style="background:var(--amarelo)"></span>Anglais · 10 % du temps`,
+    "ped1_h3":`Apprentissage transversal et développement intégral`,
+    "ped1_p":`Le développement des enfants se fait de manière intégrée, à travers l'art, l'éveil musical, le sport et des activités qui stimulent la créativité, le raisonnement, le langage et la socialisation, en accord avec l'école maternelle française.`,
+    "ped2_h3":`Le patrimoine culturel français comme salle de classe`,
+    "ped2_p":`Le travail pédagogique part des grands monuments parisiens (tour Eiffel, Arc de Triomphe, Notre-Dame), d'auteurs comme Saint-Exupéry, Perrault et La Fontaine, et de peintres comme Monet, Cézanne et Gauguin, toujours en dialogue avec les richesses de la culture brésilienne.`,
+    "ped3_h3":`Des expériences ludiques et porteuses de sens`,
+    "ped3_p":`Dès la maternelle, des activités ludiques et transversales réunissent plusieurs domaines de connaissance en une seule expérience, pour un apprentissage dynamique, global et riche de sens.`,
+    "ped4_h3":`Une équipe enseignante de niveau international`,
+    "ped4_p":`Des professeurs français titulaires, forts d'une solide expérience dans le système éducatif français, des enseignants brésiliens bilingues qualifiés et l'équipe de spécialistes du Colégio Christus.`,
+    "vida_title":`Un projet pour toute la vie 🚀`,
+    "vida_lead":`L'offre s'élargira progressivement jusqu'au lycée, pour aboutir au Baccalauréat français, un diplôme d'excellence qui ouvre l'accès aux plus grandes universités d'Europe et du monde.`,
+    "j1_h4":`Ouverture de la Section`,
+    "j1_p":`Infantil 3 (Petite Section) et Infantil 4 (Moyenne Section) sur les campus Silva Paulet et Dionísio Torres.`,
+    "j2_h4":`Nouvelles classes`,
+    "j2_p":`Ouverture de l'Infantil 5 (Grande Section) et de la 1re année du primaire (Cours Préparatoire).`,
+    "j3_h4":`Expansion progressive`,
+    "j3_p":`Élargissement progressif de l'offre, niveau après niveau, jusqu'au lycée.`,
+    "j4_h4":`Baccalauréat français`,
+    "j4_p":`Un diplôme d'excellence donnant accès aux plus grandes universités d'Europe et du monde.`,
+    "dia_kicker":`✦ Le quotidien`,
+    "dia_title":`À quoi ressemble la journée des enfants à la Section ?`,
+    "r1_h4":`Accueil et temps d'échange`,
+    "r1_p":`Les matinées commencent par l'accueil, avec les autres enfants du Colégio Christus. Vient ensuite le temps d'échange en classe : les enfants s'expriment, enrichissent leur vocabulaire et comptent en français.`,
+    "r2_h4":`Activités du matin`,
+    "r2_p":`Des activités axées sur le développement du langage oral, du langage écrit et des compétences mathématiques.`,
+    "r3_h4":`Goûter et récréation`,
+    "r3_p":`Après les activités, un goûter bien mérité et un moment de récréation.`,
+    "r4_h4":`Anglais, portugais et éducation physique`,
+    "r4_p":`La fin de matinée se partage entre les cours d'anglais, de portugais et d'éducation physique.`,
+    "r5_h4":`Après-midi créatif`,
+    "r5_p":`Cours de portugais et activités ludiques et créatives : musique, exploration et construction, jeux de groupe.`,
+    "r6_h4":`Retour à la maison`,
+    "r6_p":`Les enfants rentrent chez eux avec un riche bagage d'apprentissages développés dans les trois langues.`,
+    "pol1":`temps d'échange en français`,
+    "pol2":`éveil musical`,
+    "pol3":`récréation et sport`,
+    "pol4":`atelier d'arts`,
+    "pol5":`lecture d'histoires`,
+    "inserir_foto":`insérer une photo`,
+    "inserir_foto_coord":`insérer la photo du coordinateur`,
+    "por_kicker":`✦ Pourquoi nous choisir`,
+    "por_title":`Pourquoi choisir la Section Internationale Française au Colégio Christus ?`,
+    "m1_h3":`Tradition et excellence`,
+    "m1_p":`Colégio Christus : 75 ans d'excellence dans l'éducation brésilienne.`,
+    "m2_h3":`Un projet unique et reconnu`,
+    "m2_p":`La première Section Internationale Française du Nordeste, mise en place en partenariat officiel avec le gouvernement français.`,
+    "m3_h3":`Trois langues dès le plus jeune âge`,
+    "m3_p":`Français, portugais et anglais intégrés au quotidien scolaire, stimulant le développement cognitif, la créativité et les compétences de communication.`,
+    "m4_h3":`Une formation solide et globale`,
+    "m4_p":`Le programme international français allié aux valeurs académiques et culturelles du Colégio Christus.`,
+    "m5_h3":`Un cadre accueillant et stimulant`,
+    "m5_p":`De petites classes, des enseignants expérimentés et des infrastructures d'excellence.`,
+    "m6_h3":`Un passeport pour l'avenir`,
+    "m6_p":`Une mobilité académique nationale et au sein du réseau des écoles françaises dans le monde, avec un accès facilité aux meilleures universités internationales et brésiliennes.`,
+    "coord_kicker":`✦ Le mot du coordinateur`,
+    "coord_title":`Le mot du coordinateur`,
+    "coord_p1":`Chères familles, chers élèves,`,
+    "coord_p2":`Fort de plus de 15 ans d'expérience d'enseignement en France et au Portugal, j'ai eu le plaisir de prendre la direction de la Section Internationale Française du Colégio Christus au début de 2026. Ce magnifique projet réunit tout ce qui m'inspire : transmettre, partager, former.`,
+    "coord_quote":`Il est impressionnant de voir nos élèves, après seulement quelques semaines, commencer à comprendre le français, mais aussi et surtout à l'utiliser de façon spontanée.`,
+    "coord_p3":`Le modèle éducatif français est une richesse. Il allie excellence académique, multilinguisme et ouverture culturelle. Ici, à Fortaleza, ce modèle s'intègre à la langue et à la culture brésiliennes, mais aussi à l'identité du Colégio Christus.`,
+    "coord_p4":`Ce dynamisme me pousse à construire avec vous un projet solide, aux accents cearenses et français, multiculturel et ambitieux, pour la réussite et l'épanouissement de nos élèves. Cela se concrétisera, nous l'espérons, par l'homologation de l'Agence pour l'enseignement français à l'étranger en 2027.`,
+    "coord_p5":`Nous sommes à votre disposition pour échanger avec vous, vous présenter notre projet plus en détail et vous proposer des journées d'expérience dans nos classes. Nous aurons grand plaisir à vous accueillir, vous et vos enfants, au sein de notre Section Internationale Française.`,
+    "aefe_kicker":`✦ À propos du réseau AEFE`,
+    "aefe_title":`600 écoles françaises dans le monde 🌍`,
+    "aefe_p1":`L'Agence pour l'enseignement français à l'étranger (AEFE) est l'organisme du gouvernement français qui, sous la tutelle du ministre de l'Europe et des Affaires étrangères, coordonne le réseau des établissements d'enseignement français dans le monde. C'est le plus grand réseau d'écoles étrangères de la planète.`,
+    "aefe_p2":`Au Brésil, il n'existe à ce jour que trois écoles françaises : le Lycée Molière à Rio de Janeiro, le Lycée François Mitterrand à Brasília et le Lycée International Français de São Paulo.`,
+    "aefe_p3":`Pour en savoir plus, rendez-vous sur <a class="link-ext" href="https://www.aefe.fr" target="_blank" rel="noopener">www.aefe.fr</a>`,
+    "aefe_mil":`mille`,
+    "aefe_lab1":`établissements scolaires`,
+    "aefe_lab2":`pays`,
+    "aefe_lab3":`élèves dans le réseau en 2025`,
+    "aefe_lab4":`en passe de devenir la 1re du Nordeste brésilien`,
+    "sis_kicker":`✦ Le système scolaire français`,
+    "sis_title":`De la <span class="rabisco">maternelle<svg viewBox="0 0 120 14" preserveAspectRatio="none"><path d="M3 10 Q 18 3, 34 8 T 64 8 T 94 7 T 117 9"/></svg></span> au baccalauréat`,
+    "sis_lead":`Les cycles d'apprentissage du système scolaire français accompagnent l'élève de la maternelle jusqu'au diplôme de fin d'études.`,
+    "c_num1":`Cycle 1`,
+    "c_num2":`Cycle 2`,
+    "c_num3":`Cycle 3`,
+    "c_num4":`Cycle 4`,
+    "c_num5":`Lycée`,
+    "c1_h4":`Maternelle`,
+    "c1_p":`Scolarité obligatoire en France dès 3 ans. Comprend la Petite, la Moyenne et la Grande Section (Infantil 3, 4 et 5).`,
+    "c2_h4":`Apprentissages fondamentaux`,
+    "c2_p":`Classes de CP, CE1 et CE2 (1re à 3e année). Apparaissent l'enseignement moral et civique, les mathématiques, la découverte du monde, les arts et l'éducation physique.`,
+    "c3_h4":`Consolidation`,
+    "c3_p":`Classes de CM1, CM2 et 6e (4e à 6e année). Accent sur la littérature, l'histoire, la géographie et les sciences expérimentales.`,
+    "c4_h4":`Approfondissement (Collège)`,
+    "c4_p":`Classes de 5e, 4e et 3e (7e à 9e année), qui clôturent le collège.`,
+    "c5_h4":`Lycée`,
+    "c5_p":`Seconde, Première et Terminale, jusqu'à l'obtention du diplôme de fin d'études : le Baccalauréat.`,
+    "tab_summary":`Tableau d'équivalence des niveaux scolaires entre la France et le Brésil`,
+    "th_fr":`Système français`,
+    "th_br":`Système brésilien`,
+    "th_etapa":`Étape`,
+    "etapa_inf":`Maternelle`,
+    "etapa_ef1":`École élémentaire`,
+    "etapa_ef2":`Collège`,
+    "etapa_em":`Lycée`,
+    "faq_kicker":`✦ Questions fréquentes`,
+    "faq_title":`Questions fréquentes des parents`,
+    "q1":`À partir de quel âge l'enfant peut-il intégrer la Section Internationale Française ?`,
+    "a1":`<p>À partir de 3 ans (Petite Section / Infantil 3).</p>`,
+    "q2":`Pour quels niveaux la Section Internationale Française est-elle proposée ?`,
+    "a2":`<p>La Section a ouvert ses portes en 2026 avec les classes de :</p><ul><li>Petite Section (Infantil 3) ;</li><li>Moyenne Section (Infantil 4).</li></ul><p>En 2027 ouvriront également les classes de :</p><ul><li>Grande Section (Infantil 5) ;</li><li>CP (Cours Préparatoire, équivalent à la 1re année du primaire français).</li></ul><p>L'extension de la SIF jusqu'à la fin du lycée se fera progressivement au cours des prochaines années.</p>`,
+    "q3":`Sur quels campus du Colégio Christus la Section fonctionne-t-elle ?`,
+    "a3":`<p>La Section Internationale Française fonctionne sur les campus Silva Paulet et Dionísio Torres.</p>`,
+    "q4":`Quels sont les horaires de la Section Internationale Française ?`,
+    "a4":`<table class="horarios"><tr><td>Lundi, mercredi et vendredi</td><td>7h20 à 17h30 (pause déjeuner de 11h30 à 13h30)</td></tr><tr><td>Mardi et jeudi</td><td>7h20 à 11h30</td></tr></table>`,
+    "q5":`Je souhaite inscrire mon enfant. Comment procéder ?`,
+    "a5":`<p>Prenez rendez-vous pour une visite ou une rencontre avec la coordination de la Section Internationale Française afin que nous puissions mieux connaître votre enfant et le projet de votre famille.</p>`,
+    "q6":`Mon enfant doit-il connaître le français avant de commencer ?`,
+    "a6":`<p>En Infantil 3 et Infantil 4 (Petite Section et Moyenne Section), il est possible de commencer sans aucune connaissance préalable du français. À ce stade, l'apprentissage se fait de façon naturelle et progressive, grâce à l'immersion linguistique au quotidien.</p><p>À partir de l'Infantil 5 (Grande Section), il est recommandé que l'enfant ait déjà eu un premier contact avec le français. À l'école élémentaire, des connaissances préalables en français sont nécessaires pour l'admission. C'est pourquoi le Colégio Christus propose des cours de français pour les élèves souhaitant préparer une future intégration à la SIF, ce que l'on appelle les « entrées latérales ».</p>`,
+    "q7":`À quel niveau commence l'apprentissage de l'anglais ?`,
+    "a7":`<p>L'enseignement de l'anglais est une composante essentielle de ce projet trilingue. C'est pourquoi, dès l'Infantil 3 (Petite Section), les enfants ont 5 cours d'anglais par semaine.</p>`,
+    "q8":`Mon enfant ne va-t-il pas se mélanger avec trois langues ?`,
+    "a8":`<p>Non. Les jeunes enfants ont une grande capacité à développer plusieurs langues simultanément, surtout dans des environnements d'immersion bien structurés.</p><p>À la Section Internationale Française, chaque langue occupe des espaces et des moments pédagogiques précis, ce qui favorise un apprentissage naturel, organisé et porteur de sens. Le contact quotidien avec le français, le portugais et l'anglais contribue au développement cognitif, à la flexibilité mentale, à la créativité et à l'ouverture interculturelle. De nombreuses études montrent que le plurilinguisme dans l'enfance peut apporter des bénéfices durables pour l'apprentissage et le développement personnel et social.</p>`,
+    "q9":`La Section Internationale Française respecte-t-elle les exigences du programme brésilien ?`,
+    "a9":`<p>Oui. La Section suit simultanément les exigences du programme brésilien et les orientations pédagogiques de l'Éducation nationale française.</p><p>Les cours en portugais garantissent une pleine compatibilité avec le système éducatif brésilien, en assurant que les élèves développent toutes les compétences prévues par la BNCC. Parallèlement, les élèves bénéficient de l'enrichissement linguistique et culturel du programme français et d'opportunités de mobilité académique internationale dans d'autres écoles françaises du monde.</p>`,
+    "q10":`La Section Internationale Française s'adresse-t-elle uniquement aux familles francophones ?`,
+    "a10":`<p>Non. La SIF a été conçue aussi bien pour les familles déjà liées à la culture francophone que pour les familles brésiliennes souhaitant offrir à leurs enfants une éducation internationale, plurilingue et interculturelle.</p><p>Il n'est pas nécessaire que les parents parlent français à la maison. Des dispositifs d'accompagnement pédagogique existent pour l'admission et l'intégration des élèves sans connaissance préalable du français.</p>`,
+    "q11":`La Section Internationale Française a-t-elle un lien officiel avec la France ?`,
+    "a11":`<p>Oui. Le projet a été développé en coopération avec l'Agence pour l'enseignement français à l'étranger (AEFE) et avec le soutien des autorités diplomatiques françaises au Brésil.</p><p>L'objectif du Colégio Christus est de progresser graduellement, jusqu'au lycée, dans le processus d'homologation de la Section Internationale Française auprès des autorités éducatives françaises.</p>`,
+    "cta_mao":`on vous attend ! ✨`,
+    "cta_title":`Venez découvrir la Section Internationale Française`,
+    "cta_p":`Prenez rendez-vous avec la coordination pour découvrir le projet de près, échanger sur le parcours de votre enfant et vivre une journée d'expérience dans nos classes.`,
+    "cta_btn":`Prendre rendez-vous avec la coordination`,
+    "sede1":`📍 Campus Silva Paulet<small>Fortaleza, CE</small>`,
+    "sede2":`📍 Campus Dionísio Torres<small>Fortaleza, CE</small>`,
+    "f_nav_title":`Navigation`,
+    "f_nav1":`Le projet`,
+    "f_nav2":`Projet pédagogique`,
+    "f_nav3":`Le quotidien`,
+    "f_nav4":`Pourquoi nous choisir`,
+    "f_nav5":`Questions fréquentes`,
+    "f_info_title":`Informations`,
+    "f_info1":`Campus Silva Paulet et Dionísio Torres`,
+    "f_info2":`Fortaleza, Ceará`,
+    "f_info3":`Réseau AEFE (www.aefe.fr)`,
+    "f_copy":`© 2026 Colégio Christus. Section Internationale Française. Tous droits réservés.`
+    },
+    en:{
+    "nav_proposta":`The Project`,
+    "nav_pedagogico":`Curriculum`,
+    "nav_diaadia":`Daily Life`,
+    "nav_porque":`Why Choose Us`,
+    "nav_duvidas":`FAQ`,
+    "nav_cta":`Book a visit`,
+    "hero_badge":`<span class="flag"></span> Accredited by the French government`,
+    "hero_h1":`A <span class="vermelha rabisco">trilingual<svg viewBox="0 0 120 14" preserveAspectRatio="none"><path d="M3 10 Q 18 3, 34 8 T 64 8 T 94 7 T 117 9"/></svg></span> education with a French outlook, open to the world`,
+    "hero_sub":`An international path of excellence, with teaching in French, Portuguese and English, for children who will grow up with an intercultural repertoire and broader horizons.`,
+    "hero_cta1":`Book a visit`,
+    "hero_cta2":`Discover the project`,
+    "postal_selo":`First in NE Brazil`,
+    "postal_msg":`from Fortaleza<br>to the world ✈️`,
+    "prop_kicker":`✦ The project`,
+    "prop_title":`Welcome to the Section Internationale Française of Colégio Christus!`,
+    "prop_p1":`The Section Internationale Française of Colégio Christus, a trilingual education path accredited by the French government, is a pioneering project, unique in northeastern Brazil. Opened in 2026, it combines the Colégio's 75 years of teaching experience with the academic excellence of the French education system.`,
+    "prop_p2":`The project has a twofold goal: to offer Brazilian families a high-quality international education and to welcome international families seeking a multilingual, multicultural upbringing.`,
+    "prop_p3":`The curriculum is based on the official programs of the French Ministry of National Education, ensuring students' pedagogical continuity with other accredited schools in the worldwide AEFE network and international academic mobility. At the same time, the complementary teaching in Portuguese and English keeps the program fully compatible with the Brazilian school path.`,
+    "bento1_h4":`Academic excellence`,
+    "bento1_p":`A constant pursuit of quality learning and a tradition of widely recognized academic results.`,
+    "bento2_h4":`Humanist education`,
+    "bento2_p":`A humanist, inclusive and formative approach, in tune with the values of the French Éducation nationale.`,
+    "bento3_h4":`Whole-child development`,
+    "bento3_p":`An emphasis on developing autonomy, critical thinking and intercultural openness.`,
+    "bento4_h4":`International mobility`,
+    "bento4_p":`Pedagogical continuity with the AEFE network and guaranteed progression within the Brazilian education system.`,
+    "ped_kicker":`✦ The curriculum`,
+    "ped_title":`Daily immersion in <span class="rabisco">three languages<svg viewBox="0 0 120 14" preserveAspectRatio="none"><path d="M3 10 Q 18 3, 34 8 T 64 8 T 94 7 T 117 9"/></svg></span>`,
+    "ped_lead":`Teaching is cross-disciplinary, trilingual and based on the programs of the French Éducation nationale. French language and culture serve as a lever to lead students toward academic excellence.`,
+    "lang_fr_h3":`French`,
+    "lang_fr_horas":`about 20h per week`,
+    "lang_fr_p":`Main language of instruction. Daily immersion leads children to understand and use the language spontaneously within the first weeks.`,
+    "lang_pt_h3":`Portuguese`,
+    "lang_pt_horas":`8h per week`,
+    "lang_pt_p":`Ensures full compatibility with the Brazilian curriculum and the development of all skills required by the BNCC.`,
+    "lang_en_h3":`English`,
+    "lang_en_horas":`5 lessons per week`,
+    "lang_en_p":`Daily contact with English contributes to a genuinely multicultural experience from Infantil 3 onward.`,
+    "leg_fr":`<span class="ponto" style="background:var(--azul)"></span>French · 60% of the time`,
+    "leg_pt":`<span class="ponto" style="background:var(--vermelho)"></span>Portuguese · 30% of the time`,
+    "leg_en":`<span class="ponto" style="background:var(--amarelo)"></span>English · 10% of the time`,
+    "ped1_h3":`Cross-disciplinary learning and whole-child development`,
+    "ped1_p":`Children develop in an integrated way through art, music, sport and activities that stimulate creativity, reasoning, language and socialization, in line with the French école maternelle.`,
+    "ped2_h3":`French cultural heritage as a classroom`,
+    "ped2_p":`Lessons draw on great Parisian monuments (the Eiffel Tower, the Arc de Triomphe, Notre-Dame), authors such as Saint-Exupéry, Perrault and La Fontaine, and painters such as Monet, Cézanne and Gauguin, always in dialogue with the riches of Brazilian culture.`,
+    "ped3_h3":`Playful, meaningful experiences`,
+    "ped3_p":`From early childhood, playful and cross-disciplinary activities bring together several fields of knowledge in a single experience, for dynamic, global and meaningful learning.`,
+    "ped4_h3":`Teaching excellence to international standards`,
+    "ped4_p":`Tenured French teachers with broad experience in the French education system, qualified bilingual Brazilian teachers and the solid team of specialists at Colégio Christus.`,
+    "vida_title":`A project for life 🚀`,
+    "vida_lead":`The program will expand gradually up to high school, culminating in the French Baccalauréat, a diploma of excellence that opens the door to leading universities in Europe and around the world.`,
+    "j1_h4":`Section opens`,
+    "j1_p":`Infantil 3 (Petite Section) and Infantil 4 (Moyenne Section) at the Silva Paulet and Dionísio Torres campuses.`,
+    "j2_h4":`New classes`,
+    "j2_p":`Opening of Infantil 5 (Grande Section) and the 1st year of primary school (Cours Préparatoire).`,
+    "j3_h4":`Gradual expansion`,
+    "j3_p":`Progressive expansion of the program, grade by grade, up to high school.`,
+    "j4_h4":`French Baccalauréat`,
+    "j4_p":`A diploma of excellence giving access to leading universities in Europe and around the world.`,
+    "dia_kicker":`✦ Daily life`,
+    "dia_title":`What does a child's day at the Section look like?`,
+    "r1_h4":`Welcome and circle time`,
+    "r1_p":`Mornings begin with welcome time, alongside the other children of Colégio Christus. Then comes circle time in class: children express themselves, build vocabulary and count in French.`,
+    "r2_h4":`Morning activities`,
+    "r2_p":`Activities focused on developing oral language, written language and math skills.`,
+    "r3_h4":`Snack and playtime`,
+    "r3_p":`After the activities, a well-deserved snack and some playtime.`,
+    "r4_h4":`English, Portuguese and PE`,
+    "r4_p":`The late morning is split between English, Portuguese and physical education classes.`,
+    "r5_h4":`Creative afternoon`,
+    "r5_p":`Portuguese classes and playful, creative activities: music, exploration and building, group games.`,
+    "r6_h4":`Heading home`,
+    "r6_p":`Children head home with a rich set of learning developed in all three languages.`,
+    "pol1":`circle time in French`,
+    "pol2":`music time`,
+    "pol3":`play and sport`,
+    "pol4":`art studio`,
+    "pol5":`storytelling`,
+    "inserir_foto":`insert photo`,
+    "inserir_foto_coord":`insert coordinator's photo`,
+    "por_kicker":`✦ Why choose us`,
+    "por_title":`Why choose the Section Internationale Française at Colégio Christus?`,
+    "m1_h3":`Tradition and excellence`,
+    "m1_p":`Colégio Christus: 75 years of distinction in Brazilian education.`,
+    "m2_h3":`A unique, recognized project`,
+    "m2_p":`The first Section Internationale Française in northeastern Brazil, set up in an official partnership with the French government.`,
+    "m3_h3":`Three languages from an early age`,
+    "m3_p":`French, Portuguese and English woven into daily school life, fostering cognitive development, creativity and communication skills.`,
+    "m4_h3":`A solid, global education`,
+    "m4_p":`The French international curriculum combined with the academic and cultural values of Colégio Christus.`,
+    "m5_h3":`A warm, stimulating environment`,
+    "m5_p":`Small classes, experienced teachers and excellent facilities.`,
+    "m6_h3":`A passport to the future`,
+    "m6_p":`Academic mobility nationwide and across the worldwide network of French schools, with easier access to the best international and Brazilian universities.`,
+    "coord_kicker":`✦ A word from the coordinator`,
+    "coord_title":`A word from the coordinator`,
+    "coord_p1":`Dear families, dear students,`,
+    "coord_p2":`With more than 15 years of teaching experience in France and Portugal, I had the pleasure of taking on the role of coordinator of the Section Internationale Française at Colégio Christus in early 2026. This wonderful project brings together everything that inspires me: to pass on, to share, to educate.`,
+    "coord_quote":`It is striking to see our students, after just a few weeks, begin to understand French, but above all to use it spontaneously.`,
+    "coord_p3":`The French educational model is a treasure. It combines academic excellence, multilingualism and cultural openness. Here in Fortaleza, this model blends with Brazilian language and culture, and with the identity of Colégio Christus.`,
+    "coord_p4":`This energy drives me to build with you a solid project, with both Ceará and French touches, multicultural and ambitious, for the success and growth of our students. We hope to see it confirmed through accreditation by the Agency for French Education Abroad in 2027.`,
+    "coord_p5":`We are available to talk with you, present our project in more detail and offer trial days in our classrooms. We will be delighted to welcome you and your children to our Section Internationale Française.`,
+    "aefe_kicker":`✦ About the AEFE network`,
+    "aefe_title":`600 French schools around the world 🌍`,
+    "aefe_p1":`The Agency for French Education Abroad (AEFE) is the French government body that, under the Ministry for Europe and Foreign Affairs, coordinates the network of French schools worldwide. It is the largest network of foreign schools in the world.`,
+    "aefe_p2":`In Brazil, there are so far only three French schools: the Lycée Molière in Rio de Janeiro, the Lycée François Mitterrand in Brasília and the Lycée International Français in São Paulo.`,
+    "aefe_p3":`For more information, visit <a class="link-ext" href="https://www.aefe.fr" target="_blank" rel="noopener">www.aefe.fr</a>`,
+    "aefe_mil":`thousand`,
+    "aefe_lab1":`schools`,
+    "aefe_lab2":`countries`,
+    "aefe_lab3":`students in the network in 2025`,
+    "aefe_lab4":`on track to become the 1st in northeastern Brazil`,
+    "sis_kicker":`✦ The French school system`,
+    "sis_title":`From <span class="rabisco">maternelle<svg viewBox="0 0 120 14" preserveAspectRatio="none"><path d="M3 10 Q 18 3, 34 8 T 64 8 T 94 7 T 117 9"/></svg></span> to baccalauréat`,
+    "sis_lead":`The learning cycles of the French school system accompany students from preschool through to the final school diploma.`,
+    "c_num1":`Cycle 1`,
+    "c_num2":`Cycle 2`,
+    "c_num3":`Cycle 3`,
+    "c_num4":`Cycle 4`,
+    "c_num5":`Lycée`,
+    "c1_h4":`Maternelle (preschool)`,
+    "c1_p":`Compulsory schooling in France from age 3. Includes Petite, Moyenne and Grande Section (Infantil 3, 4 and 5).`,
+    "c2_h4":`Core learning`,
+    "c2_p":`CP, CE1 and CE2 grades (1st to 3rd year). Civic and moral education, mathematics, exploring the world, arts and physical education are introduced.`,
+    "c3_h4":`Consolidation`,
+    "c3_p":`CM1, CM2 and 6ème grades (4th to 6th year). Focus on literature, history, geography and experimental sciences.`,
+    "c4_h4":`Deepening (Collège)`,
+    "c4_p":`5ème, 4ème and 3ème grades (7th to 9th year), completing lower secondary school.`,
+    "c5_h4":`High school (Lycée)`,
+    "c5_p":`Seconde, Première and Terminale, leading to the final diploma: the Baccalauréat.`,
+    "tab_summary":`Equivalence table of school levels between France and Brazil`,
+    "th_fr":`French system`,
+    "th_br":`Brazilian system`,
+    "th_etapa":`Stage`,
+    "etapa_inf":`Preschool`,
+    "etapa_ef1":`Primary school`,
+    "etapa_ef2":`Lower secondary`,
+    "etapa_em":`High school`,
+    "faq_kicker":`✦ Frequently asked questions`,
+    "faq_title":`Parents' frequently asked questions`,
+    "q1":`From what age can a child join the Section Internationale Française?`,
+    "a1":`<p>From age 3 (Petite Section / Infantil 3).</p>`,
+    "q2":`Which year groups is the Section Internationale Française available for?`,
+    "a2":`<p>The Section began in 2026 with the classes of:</p><ul><li>Petite Section (Infantil 3);</li><li>Moyenne Section (Infantil 4).</li></ul><p>In 2027, the following classes will also open:</p><ul><li>Grande Section (Infantil 5);</li><li>CP (Cours Préparatoire, equivalent to the 1st year of French primary school).</li></ul><p>The SIF will expand gradually up to the end of high school over the coming years.</p>`,
+    "q3":`At which Colégio Christus campuses does it operate?`,
+    "a3":`<p>The Section Internationale Française operates at the Silva Paulet and Dionísio Torres campuses.</p>`,
+    "q4":`What are the Section's hours?`,
+    "a4":`<table class="horarios"><tr><td>Monday, Wednesday and Friday</td><td>7:20 a.m. to 5:30 p.m. (lunch break 11:30 a.m.&ndash;1:30 p.m.)</td></tr><tr><td>Tuesday and Thursday</td><td>7:20 a.m. to 11:30 a.m.</td></tr></table>`,
+    "q5":`I'd like to enroll my child. How do I proceed?`,
+    "a5":`<p>Book a visit or a meeting with the coordination of the Section Internationale Française so we can get to know your child and your family's plans a little better.</p>`,
+    "q6":`Does my child need to know French before starting?`,
+    "a6":`<p>In Infantil 3 and Infantil 4 (Petite Section and Moyenne Section), children can start with no prior knowledge of French. At this stage, learning happens naturally and gradually through everyday language immersion.</p><p>From Infantil 5 (Grande Section) onward, it is recommended that the child already have some prior contact with French. In primary school, prior knowledge of French is required for admission. That is why Colégio Christus offers French courses for students who wish to prepare for a future move into the SIF, known as &ldquo;lateral entries&rdquo;.</p>`,
+    "q7":`At what level does English learning begin?`,
+    "a7":`<p>English is an essential part of this trilingual project. That is why, from Infantil 3 (Petite Section), children have 5 English lessons per week.</p>`,
+    "q8":`Won't my child get confused with three languages?`,
+    "a8":`<p>No. Young children have a great capacity to develop several languages at once, especially in well-structured immersion environments.</p><p>At the Section Internationale Française, each language has its own dedicated spaces and learning moments, which supports natural, organized and meaningful learning. Daily contact with French, Portuguese and English contributes to cognitive development, mental flexibility, creativity and intercultural openness. Many studies show that multilingualism in childhood can bring lasting benefits for learning and for personal and social development.</p>`,
+    "q9":`Does the Section Internationale Française follow the Brazilian curriculum requirements?`,
+    "a9":`<p>Yes. The Section follows both the Brazilian curriculum requirements and the pedagogical guidelines of the French Éducation nationale at the same time.</p><p>Classes in Portuguese ensure full compatibility with the Brazilian education system, making sure students develop all the skills required by the BNCC. At the same time, students benefit from the linguistic and cultural enrichment of the French curriculum and from opportunities for international academic mobility in other French schools around the world.</p>`,
+    "q10":`Is the Section Internationale Française only for French-speaking families?`,
+    "a10":`<p>No. The SIF was designed both for families already connected to French-speaking culture and for Brazilian families who wish to give their children an international, multilingual and intercultural education.</p><p>Parents do not need to speak French at home. Educational support is in place for the admission and integration of students with no prior knowledge of French.</p>`,
+    "q11":`Does the Section Internationale Française have an official link with France?`,
+    "a11":`<p>Yes. The project was developed in cooperation with the Agency for French Education Abroad (AEFE) and with the support of the French diplomatic authorities in Brazil.</p><p>Colégio Christus's goal is to progress gradually, up to high school, in the process of accrediting the Section Internationale Française with the French education authorities.</p>`,
+    "cta_mao":`we can't wait to meet you! ✨`,
+    "cta_title":`Come and discover the Section Internationale Française`,
+    "cta_p":`Book a visit with the coordination team to discover the project up close, talk about your child's path and experience a day in our classrooms.`,
+    "cta_btn":`Book a visit with the coordination team`,
+    "sede1":`📍 Silva Paulet Campus<small>Fortaleza, CE</small>`,
+    "sede2":`📍 Dionísio Torres Campus<small>Fortaleza, CE</small>`,
+    "f_nav_title":`Navigation`,
+    "f_nav1":`The Project`,
+    "f_nav2":`Curriculum`,
+    "f_nav3":`Daily Life`,
+    "f_nav4":`Why Choose Us`,
+    "f_nav5":`FAQ`,
+    "f_info_title":`Information`,
+    "f_info1":`Silva Paulet and Dionísio Torres campuses`,
+    "f_info2":`Fortaleza, Ceará`,
+    "f_info3":`AEFE network (www.aefe.fr)`,
+    "f_copy":`© 2026 Colégio Christus. French International Section. All rights reserved.`
+    }
+  };
+  var META={
+    pt:{title:"Seção Internacional Francesa | Colégio Christus",lang:"pt-BR"},
+    fr:{title:"Section Internationale Française | Colégio Christus",lang:"fr"},
+    en:{title:"French International Section | Colégio Christus",lang:"en"}
+  };
+  var nodes=document.querySelectorAll("[data-i18n]");
+  var orig={};
+  nodes.forEach(function(el){var k=el.getAttribute("data-i18n"); if(orig[k]==null) orig[k]=el.innerHTML;});
+  function apply(lang){
+    nodes.forEach(function(el){
+      var k=el.getAttribute("data-i18n");
+      var v=(lang==="pt")?orig[k]:((I18N[lang]&&I18N[lang][k]!=null)?I18N[lang][k]:orig[k]);
+      if(v!=null && el.innerHTML!==v) el.innerHTML=v;
+    });
+    var m=META[lang]||META.pt;
+    document.title=m.title; document.documentElement.lang=m.lang;
+    document.querySelectorAll("#langswitch button").forEach(function(b){b.classList.toggle("ativo",b.getAttribute("data-lang")===lang);});
+    try{localStorage.setItem("sif-lang",lang);}catch(e){}
+  }
+  document.querySelectorAll("#langswitch button").forEach(function(b){
+    b.addEventListener("click",function(){apply(b.getAttribute("data-lang"));});
+  });
+  var saved="pt"; try{saved=localStorage.getItem("sif-lang")||"pt";}catch(e){}
+  apply(saved);
+})();
+</script>
+</body>
+</html>
